@@ -14,15 +14,18 @@
   nav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 
   // YouTube loads only when the visitor presses play, which keeps the page fast
-  $('playVideo').addEventListener('click', () => {
+  const playInline = (button, box, path, title) => $(button).addEventListener('click', () => {
     const frame = document.createElement('iframe');
-    frame.src = 'https://www.youtube.com/embed/Pobp8ena5Hg?autoplay=1&rel=0&enablejsapi=1';
-    frame.title = 'Meet Mostafizur Rahman, Google Ads specialist';
+    frame.src = 'https://www.youtube.com/embed/' + path + 'autoplay=1&rel=0&enablejsapi=1';
+    frame.title = title;
     frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
     frame.allowFullscreen = true;
-    $('videoContainer').replaceChildren(frame);
+    $(box).replaceChildren(frame);
   });
+  playInline('playVideo', 'videoContainer', 'Pobp8ena5Hg?', 'Meet Mostafizur Rahman, Google Ads specialist');
+  // The channel's "uploads" playlist (channel id with UU in place of UC), so new videos appear by themselves
+  playInline('playChannel', 'channelPlayer', 'videoseries?list=UUwPLziDz1aqejJJ0T5q7hlA&', 'Latest videos from PPC Mostafiz');
 
   // Audit form (delivery lives in js/leads.js)
   const form = $('auditForm');
@@ -79,7 +82,7 @@
       entry.target.classList.add('in');
       seen.unobserve(entry.target);
     }), { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.card, .review, .tools, .results, .proof, .tiles4 > div, .steps li, .circles, .compare, .checks > div, .banner').forEach((el) => {
+    document.querySelectorAll('.card, .review, .screen, .tools, .results, .proof, .tiles4 > div, .steps li, .circles, .compare, .checks > div, .banner').forEach((el) => {
       // Only hide what is still below the screen, so nothing visible flickers
       if (el.getBoundingClientRect().top < innerHeight) return;
       el.classList.add('rise');

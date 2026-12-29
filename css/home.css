@@ -191,6 +191,17 @@ figure.review::after { content: "\201D"; position: absolute; right: 22px; top: 1
 .review.ask p { margin-top: 6px; }
 .review.ask .btn { flex: none; }
 
+/* YouTube channel */
+.watch { display: grid; grid-template-columns: 1fr 1.25fr; align-items: center; gap: clamp(32px, 5vw, 64px); }
+.topics { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 32px; padding: 0; list-style: none; }
+.topics li { padding: 7px 16px; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; color: #fff; font-size: 1rem; }
+.screen .video { aspect-ratio: 16 / 9; background: radial-gradient(circle at 74% 60%, #ffb35c 0, var(--orange) 34%, #b93d08 78%); box-shadow: 0 0 0 7px rgba(255, 255, 255, .16), 0 22px 50px rgba(4, 12, 26, .5); }
+.screen .video img { position: absolute; right: 3%; bottom: 0; width: auto; height: 94%; transform-origin: 50% 100%; }
+.screen .now { position: absolute; left: 7%; top: 12%; color: #fff; font: 600 1.05rem/1.4 "Outfit", sans-serif; text-align: left; }
+.screen .now b { display: block; font-size: clamp(1.35rem, 2.5vw, 2.05rem); line-height: 1.15; }
+.screen > p { margin-top: 20px; font-size: .95rem; }
+.screen .round { background: #fff; color: var(--rust); }
+
 .tiles4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: start; }
 .tiles4 > div { display: flex; flex-direction: column; min-height: 320px; padding: 28px 24px; border-radius: 24px; background: #cfe0f8; }
 .tiles4 > :nth-child(even) { margin-top: 44px; }
@@ -296,12 +307,14 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
 /* Phone action bar */
 .bar { display: none; }
 
-@media (max-width: 1080px) {
+@media (max-width: 1180px) {
   .menu-btn { display: block; }
   .chat { margin-left: auto; }
   .nav { display: none; position: absolute; top: 82px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 12px 30px 18px; border-radius: 26px; background: var(--navy); box-shadow: 0 18px 40px rgba(4, 12, 26, .5); }
   .nav.open { display: flex; }
   .nav a { padding-block: 12px; font-size: 1.15rem; }
+}
+@media (max-width: 1080px) {
   .cards { grid-template-columns: 1fr 1fr; }
   .tools ul { grid-template-columns: repeat(5, 1fr); }
   .checks { grid-template-columns: 1fr 1fr; }
@@ -310,6 +323,7 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .hero .wrap, .about, .why, .faq, .contact .wrap, .case-notes { grid-template-columns: 1fr; }
   .pitch { padding-block: 10px 20px; }
   .figure { width: min(480px, 86%); justify-self: center; }
+  .watch { grid-template-columns: 1fr; }
   .results, .reviews, .tiles4, .steps, .cols { grid-template-columns: 1fr 1fr; }
   .swoop { display: none; }
   .banner { flex-wrap: wrap; }
@@ -331,6 +345,7 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .s2 { right: -5%; bottom: 4%; padding: 10px 14px; }
   .s2 .round { display: none; }
   .stat b { font-size: 1.5rem; }
+  .screen .round { left: 16px; bottom: 16px; width: 64px; height: 64px; }
   .cards, .reviews, .tiles4, .steps, .checks, form { grid-template-columns: 1fr; }
   .review.big { grid-column: auto; padding: 30px 28px 26px; }
   .review.big::after { right: 22px; top: 14px; font-size: 8rem; }
