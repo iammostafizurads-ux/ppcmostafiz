@@ -204,33 +204,27 @@ function initPortfolio() {
     });
   }
 
-  // 5. Contact / Free Audit Form: hands the lead over as a prefilled WhatsApp message
+  // 5. Contact / Free Audit Form (delivery lives in js/leads.js)
   const auditForm = document.getElementById('auditForm');
   const formSuccessModal = document.getElementById('formSuccessModal');
   const closeModalBtn = document.getElementById('closeModalBtn');
-  const auditWhatsAppBtn = document.getElementById('auditWhatsAppBtn');
-  const WHATSAPP_NUMBER = '8801531986507';
 
-  if (auditForm && formSuccessModal && auditWhatsAppBtn) {
-    auditForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-
-      const value = (id) => document.getElementById(id)?.value.trim() || '';
-      const leadMessage = [
-        "Hi Mostafiz, I'd like a free Google Ads audit.",
-        `Name: ${value('clientName')}`,
-        `Phone: ${value('clientPhone')}`,
-        `Email: ${value('clientEmail')}`,
-        `Website: ${value('clientWebsite')}`,
-        `Monthly ad spend: ${value('clientBudget')}`,
-        `Goal: ${value('clientMessage') || 'Not specified'}`
-      ].join('\n');
-
-      auditWhatsAppBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(leadMessage)}`;
-
-      // The form keeps its values, so nothing is lost if the visitor closes the popup
-      formSuccessModal.classList.remove('hidden');
-      formSuccessModal.classList.add('flex');
+  if (auditForm && formSuccessModal) {
+    const value = (id) => document.getElementById(id)?.value.trim() || '';
+    window.setupLeadForm({
+      form: auditForm,
+      modal: formSuccessModal,
+      subject: 'New Google Ads audit request',
+      greeting: "Hi Mostafiz, I'd like a free Google Ads audit.",
+      receivedText: 'Thank you! Your details have been sent to Mostafizur Rahman, who will review them within 24 business hours.',
+      getLead: () => ({
+        Name: value('clientName'),
+        Phone: value('clientPhone'),
+        Email: value('clientEmail'),
+        Website: value('clientWebsite'),
+        'Monthly ad spend': value('clientBudget'),
+        Goal: value('clientMessage') || 'Not specified'
+      })
     });
   }
 

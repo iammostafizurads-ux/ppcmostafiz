@@ -1712,6 +1712,7 @@
               </div>
 
               <form id="auditForm" class="space-y-5">
+                <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
                 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <!-- Name -->
@@ -1916,8 +1917,8 @@
       </div>
 
       <div class="space-y-2">
-        <h3 class="text-2xl font-bold text-white">One Last Step</h3>
-        <p class="text-sm text-slate-300">
+        <h3 data-lead-title class="text-2xl font-bold text-white">One Last Step</h3>
+        <p data-lead-text class="text-sm text-slate-300">
           Your details are ready. Tap the button below, then press Send in WhatsApp so Mostafizur Rahman receives your audit request.
         </p>
       </div>
@@ -1934,7 +1935,7 @@
         </div>
       </div>
 
-      <a id="auditWhatsAppBtn" href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm flex items-center justify-center space-x-2 transition-colors">
+      <a id="auditWhatsAppBtn" data-lead-whatsapp href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" class="w-full py-3 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm flex items-center justify-center space-x-2 transition-colors">
         <i data-lucide="message-square" class="w-4 h-4"></i>
         <span>Send Request on WhatsApp</span>
       </a>
@@ -1965,6 +1966,7 @@
   </div>
 
   <!-- Main JavaScript File -->
+  <script src="js/leads.js?v=20261229"></script>
   <script src="js/main.js?v=20261229"></script>
 
   <!-- Lucide Icon Initialization -->

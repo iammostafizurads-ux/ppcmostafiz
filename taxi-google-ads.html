@@ -1638,6 +1638,7 @@
             <div class="glass-card p-8 sm:p-10 rounded-3xl border border-amber-500/30 shadow-2xl">
               
               <form id="taxiAuditForm" class="space-y-4">
+                <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
                 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
@@ -1815,13 +1816,13 @@
         ✓
       </div>
       <div class="space-y-2">
-        <h3 class="text-2xl font-bold text-white">One Last Step</h3>
-        <p class="text-xs text-slate-300 leading-relaxed">
+        <h3 data-lead-title class="text-2xl font-bold text-white">One Last Step</h3>
+        <p data-lead-text class="text-xs text-slate-300 leading-relaxed">
           Your details are ready. Tap the button below, then press Send in WhatsApp so I receive your request and can start your custom 48-Hour Taxi PPC Audit.
         </p>
       </div>
       <div class="flex flex-col gap-2 pt-2">
-        <a id="modalWhatsAppBtn" href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition-all">
+        <a id="modalWhatsAppBtn" data-lead-whatsapp href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition-all">
           <i data-lucide="message-square" class="w-4 h-4"></i>
           <span>Send Request on WhatsApp</span>
         </a>
@@ -1843,6 +1844,7 @@
     </a>
   </div>
 
+  <script src="js/leads.js?v=20261229"></script>
   <!-- Interactive JavaScript Logic -->
   <script>
     document.addEventListener('DOMContentLoaded', () => {
@@ -1956,31 +1958,26 @@
       const auditForm = document.getElementById('taxiAuditForm');
       const modal = document.getElementById('taxiModal');
       const closeModalBtn = document.getElementById('closeTaxiModalBtn');
-      const modalWhatsAppBtn = document.getElementById('modalWhatsAppBtn');
 
       if (auditForm && modal) {
-        auditForm.addEventListener('submit', (e) => {
-          e.preventDefault();
-
-          const value = (id) => document.getElementById(id)?.value.trim() || '';
-          const label = (id) => document.getElementById(id)?.selectedOptions[0]?.text || '';
-          const waText = encodeURIComponent([
-            "Hi Mostafiz, I'd like a free Taxi PPC audit.",
-            `Company: ${value('fleetName')}`,
-            `Name: ${value('contactPerson')}`,
-            `Phone: ${value('contactPhone')}`,
-            `Email: ${value('contactEmail')}`,
-            `Service area: ${value('serviceArea')}`,
-            `Fleet size: ${label('fleetSize')}`,
-            `Ad budget: ${label('adBudget')}`,
-            `Goal: ${value('fleetChallenge') || 'Not specified'}`
-          ].join('\n'));
-          if (modalWhatsAppBtn) {
-            modalWhatsAppBtn.href = `https://wa.me/8801531986507?text=${waText}`;
-          }
-
-          modal.classList.remove('hidden');
-          modal.classList.add('flex');
+        const value = (id) => document.getElementById(id)?.value.trim() || '';
+        const label = (id) => document.getElementById(id)?.selectedOptions[0]?.text || '';
+        window.setupLeadForm({
+          form: auditForm,
+          modal,
+          subject: 'New taxi PPC audit request',
+          greeting: "Hi Mostafiz, I'd like a free Taxi PPC audit.",
+          receivedText: 'Thank you! I have your details and will prepare your custom 48-Hour Taxi PPC Audit.',
+          getLead: () => ({
+            Company: value('fleetName'),
+            Name: value('contactPerson'),
+            Phone: value('contactPhone'),
+            Email: value('contactEmail'),
+            'Service area': value('serviceArea'),
+            'Fleet size': label('fleetSize'),
+            'Ad budget': label('adBudget'),
+            Goal: value('fleetChallenge') || 'Not specified'
+          })
         });
 
         closeModalBtn?.addEventListener('click', () => {
