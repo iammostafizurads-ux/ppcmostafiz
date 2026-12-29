@@ -87,8 +87,9 @@
     });
   }
 
-  // Hide the phone action bar while the form is on screen
+  // Hide the phone action bar and WhatsApp button while the form is on screen
   new IntersectionObserver(([entry]) => {
     $('actionBar').classList.toggle('away', entry.isIntersecting);
+    $('whatsappSticky').classList.toggle('away', entry.isIntersecting);
   }).observe($('contact'));
 })();
