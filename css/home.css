@@ -52,8 +52,9 @@ h3 { font-size: 1.32rem; line-height: 1.25; }
 .btn.quiet::after { display: none; }
 
 /* Header: a pill that floats over the hero */
-.top { position: sticky; top: 14px; z-index: 20; display: flex; align-items: center; gap: 28px; width: min(1240px, 100% - 28px); height: 72px; margin: 14px auto -86px; padding: 0 12px 0 30px; border: 1px solid rgba(255, 255, 255, .24); border-radius: 999px; background: rgba(12, 30, 56, .93); color: #fff; }
-.brand { color: #fff; font-size: 1.35rem; font-weight: 700; letter-spacing: -.01em; text-decoration: none; white-space: nowrap; }
+.top { position: sticky; top: 14px; z-index: 20; display: flex; align-items: center; gap: 28px; width: min(1240px, 100% - 28px); height: 72px; margin: 14px auto -86px; padding: 0 12px 0 18px; border: 1px solid rgba(255, 255, 255, .24); border-radius: 999px; background: rgba(12, 30, 56, .93); color: #fff; }
+.brand { flex: none; }
+.brand img { display: block; }
 .nav { display: flex; gap: 28px; margin-inline: auto; }
 .nav a { padding-block: 10px; text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: #ffa45c; }
@@ -314,7 +315,11 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .banner { flex-wrap: wrap; }
 }
 @media (max-width: 640px) {
-  .top { height: 62px; margin-bottom: -76px; padding: 0 6px 0 22px; }
+  .top { height: 62px; margin-bottom: -76px; padding: 0 4px 0 12px; gap: 0; }
+  .brand { margin-right: auto; }
+  .brand img { width: auto; height: clamp(32px, 9.6vw, 38px); }
+  footer .brand img { height: 44px; }
+  .menu-btn { padding: 0 14px; }
   .nav { top: 72px; }
   .chat span:last-child { display: none; }
   .chat { padding: 0; }
