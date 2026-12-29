@@ -15,7 +15,8 @@ This project is built with static HTML, CSS and vanilla JavaScript. It requires 
 
 ## 🎨 Design
 - **Homepage** (`index.html`, `css/home.css`, `js/home.js`): plain HTML, CSS and JavaScript with no framework.
-  - Navy `#0f2747` (headings, trust), orange `#f97316` (main CTA only), off-white `#f8fafc`, slate `#1e293b`
+  - Navy `#0f2747` (headings, trust), orange `#f97316` (buttons and accents), cream `#fff4e6`, off-white `#f8fafc`, slate `#1e293b`
+  - Outfit font, self-hosted in `fonts/` (SIL Open Font License)
 - **Taxi landing page** (`taxi-google-ads.html`): Tailwind CDN and Lucide icons, with its own inline styles.
 - **Lead forms** on both pages send through `js/leads.js`.
 - `/css` and `/js` are cached for a year, so bump `?v=` on the links when those files change.

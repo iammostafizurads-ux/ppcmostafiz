@@ -79,7 +79,7 @@
       entry.target.classList.add('in');
       seen.unobserve(entry.target);
     }), { rootMargin: '0px 0px -8% 0px' });
-    document.querySelectorAll('.toolbox, .tiles4, .fields, .nudge, .results, .proof, .service, .steps, .compare').forEach((el) => {
+    document.querySelectorAll('.card, .tools, .results, .proof, .tiles4 > div, .steps li, .circles, .compare, .checks > div, .banner').forEach((el) => {
       // Only hide what is still below the screen, so nothing visible flickers
       if (el.getBoundingClientRect().top < innerHeight) return;
       el.classList.add('rise');
