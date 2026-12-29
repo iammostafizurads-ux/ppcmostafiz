@@ -6,7 +6,7 @@
  */
 (function () {
   // After activation, FormSubmit emails a random alias that can replace this address to hide it
-  const FORMSUBMIT_RECIPIENT = 'iammostafizurads@gmail.com';
+  const FORMSUBMIT_RECIPIENT = 'ppcmostafiz@gmail.com';
   const WHATSAPP_NUMBER = '8801531986507';
 
   async function sendEmail(lead, subject, honeypot) {
