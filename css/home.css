@@ -163,15 +163,32 @@ h3 { font-size: 1.32rem; line-height: 1.25; }
 .case-notes p { margin-top: 8px; }
 
 /* Industries */
+.flags { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 24px 0 0; padding: 0; list-style: none; }
+.flags li { display: flex; align-items: center; gap: 10px; padding: 6px 18px 6px 6px; border-radius: 999px; background: #fff; box-shadow: 0 2px 12px rgba(15, 39, 71, .1); color: var(--navy); font-weight: 600; }
+.flags img, .review img { flex: none; border-radius: 50%; box-shadow: 0 0 0 1px rgba(15, 39, 71, .14); }
 .reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.review { display: flex; flex-direction: column; margin: 0; padding: 30px 28px; border-radius: 22px; background: #fff; box-shadow: 0 4px 22px rgba(15, 39, 71, .08); }
-.stars { color: var(--orange); font-size: 1.35rem; line-height: 1; letter-spacing: 3px; }
-.review blockquote { margin: 18px 0 24px; font-size: 1.08rem; }
-.review figcaption { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); }
-.review figcaption b { color: var(--navy); font-weight: 600; }
-.review.ask { background: #ffd9b0; }
-.review.ask p { margin: 12px 0 26px; }
-.review.ask .btn { margin-top: auto; align-self: flex-start; }
+.review { position: relative; display: flex; flex-direction: column; margin: 0; padding: 30px 28px 26px; overflow: hidden; border-radius: 24px; background: #fff; box-shadow: 0 4px 22px rgba(15, 39, 71, .1); }
+figure.review::after { content: "\201D"; position: absolute; right: 22px; top: 14px; color: #ffd9b0; font-size: 8rem; font-weight: 700; line-height: 1; pointer-events: none; }
+.stars { color: var(--orange); font-size: 1.6rem; line-height: 1; letter-spacing: 3px; }
+.review blockquote { position: relative; z-index: 1; margin: 34px 0 26px; font-size: 1.1rem; }
+.review mark { padding: 1px 3px; border-radius: 5px; background: #ffe3c4; color: var(--navy); font-weight: 600; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.review figcaption { display: flex; align-items: center; gap: 14px; margin-top: auto; color: var(--muted); }
+.review figcaption b { display: block; color: var(--navy); font-size: 1.15rem; line-height: 1.25; }
+.review.big { grid-column: span 2; padding: 40px 40px 34px; background: radial-gradient(circle at 100% 100%, rgba(249, 115, 22, .5) 0, transparent 46%), linear-gradient(140deg, #1d4680, var(--deep) 70%); color: #fff; }
+.review.big::after { right: 34px; top: 16px; color: rgba(255, 255, 255, .16); font-size: 9rem; }
+.review.big blockquote { font-size: clamp(1.3rem, 2.3vw, 1.8rem); line-height: 1.4; }
+.review.big mark { padding: 0; margin: 0; background: none; color: #ffa45c; }
+.review.big figcaption { color: var(--soft); }
+.review.big figcaption b { color: #fff; }
+.review.warm { background: var(--orange); color: var(--deep); }
+.review.warm::after { color: rgba(255, 255, 255, .32); }
+.review.warm .stars { color: var(--deep); }
+.review.warm blockquote { font-size: 1.7rem; font-weight: 600; line-height: 1.25; }
+.review.warm mark { padding: 0; margin: 0; background: none; color: inherit; }
+.review.warm figcaption, .review.warm figcaption b { color: var(--deep); }
+.review.ask { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: 24px; background: #ffd9b0; }
+.review.ask p { margin-top: 6px; }
+.review.ask .btn { flex: none; }
 
 .tiles4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: start; }
 .tiles4 > div { display: flex; flex-direction: column; min-height: 320px; padding: 28px 24px; border-radius: 24px; background: #cfe0f8; }
@@ -310,6 +327,9 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .s2 .round { display: none; }
   .stat b { font-size: 1.5rem; }
   .cards, .reviews, .tiles4, .steps, .checks, form { grid-template-columns: 1fr; }
+  .review.big { grid-column: auto; padding: 30px 28px 26px; }
+  .review.big::after { right: 22px; top: 14px; font-size: 8rem; }
+  .review.ask { flex-direction: column; align-items: flex-start; }
   .tiles4 > div { min-height: 0; }
   .tiles4 > :nth-child(even) { margin-top: 0; }
   .tools ul { grid-template-columns: repeat(3, 1fr); }
