@@ -1,32 +1,35 @@
 /**
  * Lead delivery shared by the homepage and taxi page audit forms.
- * Sends the lead by email through Web3Forms. While the key is empty, or if the
- * email fails, the popup asks the visitor to send the same details on WhatsApp.
+ * Sends the lead by email through FormSubmit. Until the inbox owner confirms
+ * FormSubmit's activation email, or if sending fails, the popup asks the visitor
+ * to send the same details on WhatsApp.
  */
 (function () {
-  // Web3Forms access key: made for browser use, and it only sends to the inbox it was created with
-  const WEB3FORMS_ACCESS_KEY = '';
+  // After activation, FormSubmit emails a random alias that can replace this address to hide it
+  const FORMSUBMIT_RECIPIENT = 'iammostafizurads@gmail.com';
   const WHATSAPP_NUMBER = '8801531986507';
 
-  async function sendEmail(lead, subject, isBot) {
-    if (!WEB3FORMS_ACCESS_KEY) return false;
+  async function sendEmail(lead, subject, honeypot) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), 10000);
     try {
-      const response = await fetch('https://api.web3forms.com/submit', {
+      const response = await fetch(`https://formsubmit.co/ajax/${FORMSUBMIT_RECIPIENT}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify({
-          access_key: WEB3FORMS_ACCESS_KEY,
-          subject,
-          replyto: lead.Email,
-          botcheck: isBot,
+          _subject: subject,
+          _replyto: lead.Email,
+          _template: 'table',
+          _honey: honeypot,
           ...lead
         }),
         signal: controller.signal
       });
       const result = await response.json();
-      return response.ok && result.success === true;
+      // FormSubmit returns success as a string, and "false" while the form awaits activation
+      const accepted = response.ok && String(result.success) === 'true';
+      if (!accepted) console.warn('Lead email not accepted:', result.message);
+      return accepted;
     } catch (err) {
       console.warn('Lead email failed:', err);
       return false;
@@ -63,7 +66,7 @@
 
       submitBtn.disabled = true;
       submitLabel.textContent = 'Sending...';
-      const emailed = await sendEmail(lead, subject, form.querySelector('[name="botcheck"]').checked);
+      const emailed = await sendEmail(lead, subject, form.querySelector('[name="_honey"]').value);
       submitBtn.disabled = false;
       submitLabel.textContent = pending.submit;
 
