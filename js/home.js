@@ -59,6 +59,34 @@
     if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
   });
 
+  // Motion: skipped when the visitor prefers less of it
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('[data-count]').forEach((el) => {
+      const target = Number(el.dataset.count);
+      const decimals = (el.dataset.count.split('.')[1] || '').length;
+      const start = performance.now();
+      const tick = (now) => {
+        const t = Math.min(Math.max(now - start, 0) / 1400, 1);
+        const n = target * (1 - Math.pow(1 - t, 3));
+        el.textContent = (el.dataset.prefix || '') + n.toLocaleString('en-US', { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+
+    const seen = new IntersectionObserver((entries) => entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      seen.unobserve(entry.target);
+    }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.toolbox, .fields, .results, .proof, .service, .steps, .compare').forEach((el) => {
+      // Only hide what is still below the screen, so nothing visible flickers
+      if (el.getBoundingClientRect().top < innerHeight) return;
+      el.classList.add('rise');
+      seen.observe(el);
+    });
+  }
+
   // Hide the phone action bar while the form is on screen
   new IntersectionObserver(([entry]) => {
     $('actionBar').classList.toggle('away', entry.isIntersecting);
