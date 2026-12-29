@@ -163,6 +163,16 @@ h3 { font-size: 1.32rem; line-height: 1.25; }
 .case-notes p { margin-top: 8px; }
 
 /* Industries */
+.reviews { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.review { display: flex; flex-direction: column; margin: 0; padding: 30px 28px; border-radius: 22px; background: #fff; box-shadow: 0 4px 22px rgba(15, 39, 71, .08); }
+.stars { color: var(--orange); font-size: 1.35rem; line-height: 1; letter-spacing: 3px; }
+.review blockquote { margin: 18px 0 24px; font-size: 1.08rem; }
+.review figcaption { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); }
+.review figcaption b { color: var(--navy); font-weight: 600; }
+.review.ask { background: #ffd9b0; }
+.review.ask p { margin: 12px 0 26px; }
+.review.ask .btn { margin-top: auto; align-self: flex-start; }
+
 .tiles4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; align-items: start; }
 .tiles4 > div { display: flex; flex-direction: column; min-height: 320px; padding: 28px 24px; border-radius: 24px; background: #cfe0f8; }
 .tiles4 > :nth-child(even) { margin-top: 44px; }
@@ -282,7 +292,7 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .hero .wrap, .about, .why, .faq, .contact .wrap, .case-notes { grid-template-columns: 1fr; }
   .pitch { padding-block: 10px 20px; }
   .figure { width: min(480px, 86%); justify-self: center; }
-  .results, .tiles4, .steps, .cols { grid-template-columns: 1fr 1fr; }
+  .results, .reviews, .tiles4, .steps, .cols { grid-template-columns: 1fr 1fr; }
   .swoop { display: none; }
   .banner { flex-wrap: wrap; }
 }
@@ -299,7 +309,7 @@ footer { padding-block: 110px 32px; background: var(--deep); color: var(--soft);
   .s2 { right: -5%; bottom: 4%; padding: 10px 14px; }
   .s2 .round { display: none; }
   .stat b { font-size: 1.5rem; }
-  .cards, .tiles4, .steps, .checks, form { grid-template-columns: 1fr; }
+  .cards, .reviews, .tiles4, .steps, .checks, form { grid-template-columns: 1fr; }
   .tiles4 > div { min-height: 0; }
   .tiles4 > :nth-child(even) { margin-top: 0; }
   .tools ul { grid-template-columns: repeat(3, 1fr); }
