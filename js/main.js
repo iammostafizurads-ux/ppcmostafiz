@@ -204,90 +204,33 @@ function initPortfolio() {
     });
   }
 
-  // 5. Contact / Free Audit Form Submission connected to Telegram Bot
+  // 5. Contact / Free Audit Form: hands the lead over as a prefilled WhatsApp message
   const auditForm = document.getElementById('auditForm');
   const formSuccessModal = document.getElementById('formSuccessModal');
   const closeModalBtn = document.getElementById('closeModalBtn');
-  const submitBtn = document.getElementById('submitAuditBtn');
+  const auditWhatsAppBtn = document.getElementById('auditWhatsAppBtn');
+  const WHATSAPP_NUMBER = '8801531986507';
 
-  // Telegram Lead Alert Configuration (Disconnected)
-  const TELEGRAM_CONFIG = {
-    botToken: '',
-    chatId: ''
-  };
-
-  if (auditForm) {
-    auditForm.addEventListener('submit', async (e) => {
+  if (auditForm && formSuccessModal && auditWhatsAppBtn) {
+    auditForm.addEventListener('submit', (e) => {
       e.preventDefault();
 
-      const name = document.getElementById('clientName')?.value.trim();
-      const email = document.getElementById('clientEmail')?.value.trim();
-      const website = document.getElementById('clientWebsite')?.value.trim();
-      const budget = document.getElementById('clientBudget')?.value || 'Not specified';
-      const message = document.getElementById('clientMessage')?.value.trim() || 'No additional message';
+      const value = (id) => document.getElementById(id)?.value.trim() || '';
+      const leadMessage = [
+        "Hi Mostafiz, I'd like a free Google Ads audit.",
+        `Name: ${value('clientName')}`,
+        `Phone: ${value('clientPhone')}`,
+        `Email: ${value('clientEmail')}`,
+        `Website: ${value('clientWebsite')}`,
+        `Monthly ad spend: ${value('clientBudget')}`,
+        `Goal: ${value('clientMessage') || 'Not specified'}`
+      ].join('\n');
 
-      if (!name || !email || !website) {
-        alert('Please fill out all required fields (Name, Email, Website).');
-        return;
-      }
+      auditWhatsAppBtn.href = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(leadMessage)}`;
 
-      // Show loading state
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = `
-          <svg class="animate-spin -ml-1 mr-3 h-5 w-5 text-white inline-block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
-            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-          </svg>
-          Submitting Audit Request...
-        `;
-      }
-
-      try {
-        // Dispatch lead directly to Telegram if chatId is configured
-        if (TELEGRAM_CONFIG.botToken && TELEGRAM_CONFIG.chatId) {
-          const leadMessage = 
-            `🚀 *NEW GOOGLE ADS AUDIT LEAD!*\n\n` +
-            `👤 *Name:* ${name}\n` +
-            `📧 *Email:* ${email}\n` +
-            `🌐 *Website:* ${website}\n` +
-            `💰 *Ad Spend:* ${budget}\n` +
-            `💬 *Challenge/Goal:* ${message}\n\n` +
-            `📅 *Submitted:* ${new Date().toLocaleString()}`;
-
-          await fetch(`https://api.telegram.org/bot${TELEGRAM_CONFIG.botToken}/sendMessage`, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              chat_id: TELEGRAM_CONFIG.chatId,
-              text: leadMessage,
-              parse_mode: 'Markdown'
-            })
-          });
-        }
-      } catch (err) {
-        console.warn('Telegram notification delivery note:', err);
-      } finally {
-        if (submitBtn) {
-          submitBtn.disabled = false;
-          submitBtn.innerHTML = `
-            <span>Claim Your Free Google Ads Audit</span>
-            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          `;
-        }
-
-        // Display Success Modal
-        if (formSuccessModal) {
-          formSuccessModal.classList.remove('hidden');
-          formSuccessModal.classList.add('flex');
-        }
-
-        auditForm.reset();
-        if (spendSlider) {
-          spendSlider.value = 5000;
-          updateCalculator();
-        }
-      }
+      // The form keeps its values, so nothing is lost if the visitor closes the popup
+      formSuccessModal.classList.remove('hidden');
+      formSuccessModal.classList.add('flex');
     });
   }
 
