@@ -25,7 +25,7 @@ This project is built with static HTML, CSS and vanilla JavaScript. It requires 
 - `/css` and `/js` are cached for a year, so bump `?v=` on the links when those files change.
 
 ## 🔎 SEO
-- The main address is `https://www.ppcmostafiz.com`. `vercel.json` sends the address without `www` there, so keep `www` as the primary domain in Vercel, or the two redirects will loop.
+- The main address is `https://www.ppcmostafiz.com`. Vercel's domain settings already redirect the address without `www` to it.
 - When you add a page, give it a title, description and canonical link, and add it to `sitemap.xml`.
 - Don't add review or star markup for the site's own client reviews. Google doesn't allow it.
 
