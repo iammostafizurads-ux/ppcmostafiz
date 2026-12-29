@@ -74,6 +74,13 @@ h3 { font-size: 1.32rem; line-height: 1.25; }
 .play-link:hover { text-decoration: underline; text-underline-offset: 5px; }
 .play-link .round { background: rgba(255, 255, 255, .16); color: #fff; }
 .assure { margin-top: 24px; font-size: 1rem; }
+.find > span { width: 100%; }
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 22px; font-size: 1rem; }
+.find ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.find a { display: flex; align-items: center; gap: 9px; min-height: 44px; padding: 5px 15px 5px 8px; border: 1px solid rgba(255, 255, 255, .22); border-radius: 999px; background: rgba(255, 255, 255, .07); color: #fff; font-weight: 600; text-decoration: none; transition: background-color .15s; }
+.find a:hover { background: rgba(255, 255, 255, .18); }
+.find .mark { display: grid; place-items: center; width: 27px; height: 27px; border-radius: 8px; }
+.find svg { width: 16px; height: 16px; }
 .figure { position: relative; max-width: 570px; justify-self: end; }
 .figure::before { content: ""; position: absolute; inset: 9% 9% 0; border-radius: 999px 999px 0 0; background: linear-gradient(#3c7bd0, #1d4680); box-shadow: 0 0 0 16px rgba(255, 255, 255, .07); }
 .me { position: relative; width: 100%; }
