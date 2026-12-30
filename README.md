@@ -18,6 +18,7 @@ This project is built with static HTML, CSS and vanilla JavaScript. It requires 
   - Navy `#0f2747` (headings, trust), orange `#f97316` (buttons and accents), cream `#fff4e6`, off-white `#f8fafc`, slate `#1e293b`
   - Outfit font, self-hosted in `fonts/` (SIL Open Font License)
 - **Taxi landing page** (`taxi-google-ads.html`): uses the homepage's `css/home.css` and `js/home.js`, plus `css/taxi.css` for its own sections and `js/taxi.js` for its form fields and calculator.
+- **Blog articles** (`blog/`): use `css/home.css` plus `css/article.css`, and `js/article.js` for the phone menu. `blog/index.html` is the list at `/blog`: add each new post there (newest first), in its structured data and in `sitemap.xml`.
 - **Lead forms** on both pages send through `js/leads.js`.
 - `/css` and `/js` are cached for a year, so bump `?v=` on the links in both pages when those files change.
 
