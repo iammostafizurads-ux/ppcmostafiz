@@ -2,6 +2,8 @@
 .taxi-hero { background: radial-gradient(ellipse 40% 70% at 100% 62%, rgba(200, 88, 18, .6) 0, transparent 100%), linear-gradient(90deg, rgba(10, 26, 49, .84) 0, rgba(10, 26, 49, .7) 45%, rgba(10, 26, 49, .3) 100%), url("/images/taxi/taxis-from-above.webp") center / cover, var(--deep); }
 .taxi-hero h1 { font-size: clamp(2.4rem, 4.5vw, 3.9rem); }
 .taxi-hero .play-link .round { background: rgba(255, 255, 255, .16); }
+.taxi-hero .find a { background: rgba(10, 26, 49, .72); }
+.taxi-hero .find a:hover { background: #1b3b66; }
 .ad { position: absolute; z-index: 1; right: -4%; top: 15%; width: clamp(172px, 34%, 200px); padding: 14px; border-radius: 20px; background: #fff; box-shadow: 0 0 0 7px rgba(255, 255, 255, .28), 0 18px 40px rgba(4, 12, 26, .45); color: var(--ink); font-size: .92rem; line-height: 1.35; }
 .ad .bar1 { margin-bottom: 10px; padding: 7px 10px; border: 1px solid var(--line); font-size: .85rem; }
 .ad small, .ad b, .ad > span { display: block; padding-inline: 4px; }
