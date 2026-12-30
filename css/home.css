@@ -55,7 +55,7 @@ h3 { font-size: 1.32rem; line-height: 1.25; }
 .top { position: sticky; top: 14px; z-index: 20; display: flex; align-items: center; gap: 28px; width: min(1240px, 100% - 28px); height: 72px; margin: 14px auto -86px; padding: 0 12px 0 18px; border: 1px solid rgba(255, 255, 255, .24); border-radius: 999px; background: rgba(12, 30, 56, .93); color: #fff; }
 .brand { flex: none; }
 .brand img { display: block; }
-.nav { display: flex; gap: 28px; margin-inline: auto; }
+.nav { display: flex; gap: 24px; margin-inline: auto; }
 .nav a { padding-block: 10px; text-decoration: none; white-space: nowrap; }
 .nav a:hover { color: #ffa45c; }
 .chat { display: flex; align-items: center; gap: 12px; padding-right: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
@@ -337,7 +337,7 @@ footer { padding-block: 110px 108px; background: var(--deep); color: var(--soft)
 .wa .ico { width: 27px; height: 27px; }
 .wa.away { transform: translateY(110px); visibility: hidden; }
 
-@media (max-width: 1180px) {
+@media (max-width: 1250px) {
   .menu-btn { display: block; }
   .chat { margin-left: auto; }
   .nav { display: none; position: absolute; top: 82px; left: 0; right: 0; flex-direction: column; gap: 0; padding: 12px 30px 18px; border-radius: 26px; background: var(--navy); box-shadow: 0 18px 40px rgba(4, 12, 26, .5); }

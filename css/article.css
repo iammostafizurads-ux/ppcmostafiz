@@ -63,3 +63,26 @@
   .steps-list > li > h3 { display: flex; align-items: center; min-height: 38px; padding-left: 52px; }
   .offer .btn { width: 100%; justify-content: space-between; }
 }
+
+/* Blog list: the newest post is the wide card, older ones sit in a grid under it */
+.blog-hero { padding-block: 150px 72px; }
+.hero.blog-hero .wrap { display: block; padding-top: 0; }
+.posts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+.post { position: relative; display: flex; flex-direction: column; margin: 0; padding: 0; width: auto; overflow: hidden; border-radius: 24px; background: #fff; box-shadow: 0 4px 22px rgba(15, 39, 71, .1); transition: transform .2s, box-shadow .2s; }
+.post:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(15, 39, 71, .16); }
+.post img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.post div { padding: 26px 28px 30px; }
+.post h2 { font-size: 1.5rem; line-height: 1.2; }
+.post h2 a { text-decoration: none; }
+.post h2 a::after { content: ""; position: absolute; inset: 0; }
+.post p { margin-top: 12px; color: var(--muted); }
+.post .meta { margin: 0 0 10px; font-size: .98rem; }
+.post .read { color: var(--rust); font-weight: 600; }
+.post:first-child { display: grid; grid-template-columns: 1fr 1fr; grid-column: 1 / -1; align-items: center; }
+.post:first-child img { height: 100%; min-height: 380px; }
+.post:first-child div { padding: clamp(28px, 4vw, 52px); }
+.post:first-child h2 { font-size: clamp(1.6rem, 2.8vw, 2.3rem); }
+@media (max-width: 760px) {
+  .posts, .post:first-child { grid-template-columns: 1fr; }
+  .post:first-child img { height: auto; min-height: 0; }
+}
