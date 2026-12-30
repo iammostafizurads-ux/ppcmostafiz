@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +9,7 @@
   <link rel="canonical" href="https://www.ppcmostafiz.com/taxi-google-ads">
   <meta name="robots" content="max-image-preview:large">
   <meta name="author" content="Mostafizur Rahman">
+  <meta name="theme-color" content="#0f2747">
   <meta property="og:site_name" content="PPC Mostafiz">
   <meta property="og:title" content="Google Ads for Taxi &amp; Airport Transfer Companies | PPC Mostafiz">
   <meta property="og:description" content="More direct dispatch calls and pre-booked airport runs for taxi, private hire and airport transfer fleets.">
@@ -20,10 +21,15 @@
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Favicon Icon -->
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="preload" as="image" href="/images/mostafizur-rahman.webp?v=2">
+  <link rel="preload" as="image" href="/images/taxi/taxis-from-above.webp">
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/outfit.woff2" crossorigin>
+  <link rel="stylesheet" href="/css/home.css?v=20261229p">
+  <link rel="stylesheet" href="/css/taxi.css?v=20261230c">
 
   <script type="application/ld+json">
 {
@@ -123,1942 +129,309 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-PN5HK2LC');</script>
   <!-- End Google Tag Manager -->
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap">
-
-  <!-- Embedded Critical Styles -->
-  <style>
-    body {
-      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
-      background-color: #0b0f19;
-      color: #f8fafc;
-      overflow-x: hidden;
-    }
-
-    /* Glassmorphism Navigation */
-    .glass-nav {
-      background: rgba(11, 15, 25, 0.92) !important;
-      backdrop-filter: blur(16px) !important;
-      -webkit-backdrop-filter: blur(16px) !important;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
-      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5) !important;
-      z-index: 50;
-    }
-
-    .glass-card {
-      background: rgba(17, 24, 39, 0.7);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid #1f293d;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
-    }
-    .glass-card:hover {
-      border-color: rgba(245, 158, 11, 0.4);
-      transform: translateY(-3px);
-      box-shadow: 0 12px 30px -10px rgba(245, 158, 11, 0.15);
-    }
-
-    .glass-card-emerald:hover {
-      border-color: rgba(0, 201, 130, 0.4) !important;
-      box-shadow: 0 12px 30px -10px rgba(0, 201, 130, 0.15) !important;
-    }
-
-    /* Primary Emerald CTA Button */
-    .btn-emerald-primary {
-      background: #00c982 !important;
-      background-color: #00c982 !important;
-      color: #ffffff !important;
-      font-weight: 700 !important;
-      font-size: 0.95rem !important;
-      border-radius: 8px !important;
-      transition: all 0.25s ease !important;
-      box-shadow: 0 0 25px -2px rgba(0, 201, 130, 0.55), 0 4px 16px rgba(0, 201, 130, 0.35) !important;
-      border: 1px solid rgba(255, 255, 255, 0.2) !important;
-      text-decoration: none !important;
-    }
-    .btn-emerald-primary:hover {
-      background: #00d084 !important;
-      background-color: #00d084 !important;
-      color: #ffffff !important;
-      box-shadow: 0 0 35px rgba(0, 201, 130, 0.8), 0 6px 22px rgba(0, 201, 130, 0.5) !important;
-      transform: translateY(-1px) !important;
-      filter: brightness(1.08) !important;
-    }
-
-    /* Taxi Amber Button */
-    .btn-taxi-amber {
-      background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%) !important;
-      color: #0b0f19 !important;
-      font-weight: 700 !important;
-      font-size: 0.95rem !important;
-      border-radius: 8px !important;
-      transition: all 0.25s ease !important;
-      box-shadow: 0 0 25px -2px rgba(245, 158, 11, 0.5), 0 4px 16px rgba(245, 158, 11, 0.3) !important;
-      border: 1px solid rgba(255, 255, 255, 0.25) !important;
-      text-decoration: none !important;
-    }
-    .btn-taxi-amber:hover {
-      background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%) !important;
-      box-shadow: 0 0 35px rgba(245, 158, 11, 0.75), 0 6px 22px rgba(245, 158, 11, 0.45) !important;
-      transform: translateY(-1px) !important;
-      filter: brightness(1.05) !important;
-    }
-
-    .text-gradient-amber {
-      background: linear-gradient(135deg, #ffffff 25%, #fbbf24 70%, #f59e0b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .text-gradient-blue {
-      background: linear-gradient(135deg, #ffffff 30%, #60a5fa 70%, #1a73e8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .bg-mesh-taxi {
-      background-image: 
-        radial-gradient(circle at 15% 15%, rgba(245, 158, 11, 0.12) 0%, transparent 40%),
-        radial-gradient(circle at 85% 25%, rgba(0, 201, 130, 0.08) 0%, transparent 45%),
-        radial-gradient(circle at 50% 65%, rgba(26, 115, 232, 0.08) 0%, transparent 50%);
-    }
-
-    /* Range slider styling */
-    input[type="range"] {
-      -webkit-appearance: none;
-      appearance: none;
-      background: #1f293d;
-      height: 8px;
-      border-radius: 9999px;
-      outline: none;
-    }
-    input[type="range"]::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: #f59e0b;
-      cursor: pointer;
-      box-shadow: 0 0 12px rgba(245, 158, 11, 0.8);
-      border: 2px solid #ffffff;
-      transition: transform 0.15s ease;
-    }
-    input[type="range"]::-webkit-slider-thumb:hover {
-      transform: scale(1.15);
-    }
-  
-    /* Sticky WhatsApp button */
-    .wa { position: fixed; right: 24px; bottom: 24px; z-index: 40; display: flex; align-items: center; gap: 12px; height: 66px; padding: 0 9px; border: 1px solid rgba(255, 255, 255, .28); border-radius: 999px; background: #0f2747; color: #b9f3cd; box-shadow: 0 10px 28px rgba(4, 12, 26, .4); font-size: .88rem; line-height: 1.3; text-decoration: none; transition: transform .2s, background-color .15s; }
-    .wa:hover { background: #1b3b66; }
-    .wa img { flex: none; width: 48px; height: 48px; border: 2px solid #25d366; border-radius: 50%; }
-    .wa b { display: block; color: #fff; font-size: 1.05rem; font-weight: 600; }
-    .wa i { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: #1fa855; color: #fff; }
-    .wa .ico { width: 27px; height: 27px; }
-    @media (max-width: 1023px) { .wa { display: none; } }
-  </style>
-  <!-- Compiled Tailwind classes. Rebuild after changing classes, see README -->
-  <link rel="stylesheet" href="/css/taxi.css?v=20261229a">
 </head>
-<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-amber-500/30 selection:text-amber-300">
-
+<body>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PN5HK2LC"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <!-- Top Announcement Bar for Fleets -->
-  <div class="bg-gradient-to-r from-amber-950/60 via-amber-900/40 to-slate-900 border-b border-amber-500/20 py-2 px-4 text-xs font-medium text-amber-200">
-    <div class="max-w-7xl mx-auto flex items-center justify-between flex-wrap gap-2">
-      <div class="flex items-center space-x-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-        <span class="font-bold text-amber-300">TAXI & PRIVATE HIRE PPC:</span>
-        <span class="text-slate-300">Accepting 2 new fleet partners for private hire & airport transfer scaling.</span>
-      </div>
-      <div class="flex items-center space-x-4">
-        <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi/chauffeur%20fleet%20operator.%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20company." target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:text-emerald-300 font-semibold flex items-center gap-1">
-          <svg class="w-3.5 h-3.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-          <span>Direct WhatsApp Chat</span>
-        </a>
-        <a href="/" class="text-slate-400 hover:text-white transition-colors">
-          <span>Main Portfolio ➔</span>
-        </a>
-      </div>
-    </div>
-  </div>
-
-  <!-- Sticky Navigation Bar -->
-  <header id="navbar" class="sticky top-0 left-0 right-0 z-50 transition-all duration-300 glass-nav py-3.5 sm:py-4 px-4 sm:px-6 lg:px-8 bg-[#0b0f19]/90 backdrop-blur-md border-b border-white/10 shadow-lg">
-    <div class="max-w-7xl mx-auto flex items-center justify-between">
-      
-      <!-- Brand Logo -->
-      <a href="/" class="flex items-center space-x-3 group flex-shrink-0">
-        <img src="/images/logo/logo-color-on-dark.svg" width="199" height="40" alt="PPC Mostafiz" class="h-10 w-auto">
-      </a>
-
-      <!-- Desktop Nav -->
-      <nav class="hidden xl:flex items-center space-x-1 lg:space-x-2 text-sm font-medium">
-        <a href="#hero" class="px-3.5 py-2 rounded-lg text-red-400 hover:text-red-300 hover:bg-red-500/10 transition-colors flex items-center space-x-1.5 font-medium whitespace-nowrap">
-          <span class="w-2 h-2 rounded-full bg-red-500 animate-pulse"></span>
-          <span>Video Intro</span>
-        </a>
-        <a href="#case-studies" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">Case Studies</a>
-        <a href="#traps" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">5 Wasters</a>
-        <a href="#system" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">The System</a>
-        <a href="#about-consultant" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">Why Me</a>
-        <a href="#calculator" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">ROI Calculator</a>
-        <a href="#faq" class="nav-link px-3.5 py-2 rounded-lg text-[#e2e8f0] hover:text-[#10b981] hover:bg-slate-800/60 transition-colors font-medium whitespace-nowrap">FAQ</a>
-      </nav>
-
-      <!-- Right CTA Button -->
-      <div class="hidden xl:flex items-center space-x-4 flex-shrink-0">
-        <a href="#audit-form" class="btn-emerald-primary bg-[#00c982] hover:bg-[#00d084] text-white font-bold text-[0.95rem] px-5 py-2.5 rounded-lg flex items-center space-x-1.5 shadow-[0_0_25px_rgba(0,201,130,0.55)] hover:shadow-[0_0_35px_rgba(0,201,130,0.8)] transition-all hover:brightness-105 active:scale-95 whitespace-nowrap">
-          <span>Book a Free Audit</span>
-          <svg class="w-4 h-4 stroke-[2.5]" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
-        </a>
-      </div>
-
-      <!-- Mobile Menu Button -->
-      <div class="flex xl:hidden">
-        <button id="mobileMenuBtn" aria-label="Toggle Navigation Menu" class="p-2.5 rounded-xl text-slate-400 hover:text-white hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500">
-          <svg class="w-6 h-6 menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
-          <svg class="w-6 h-6 close-icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
-        </button>
-      </div>
-
-    </div>
-
-    <!-- Mobile Slide-out Menu -->
-    <div id="mobileMenu" class="hidden xl:hidden flex-col px-4 pt-3 pb-6 space-y-2 bg-[#0b0f19]/95 backdrop-blur-xl border-b border-[#1f293d]">
-      <a href="#hero" class="mobile-nav-link px-4 py-3 rounded-lg text-red-300 hover:text-red-200 hover:bg-slate-800 text-base font-medium flex items-center space-x-2">
-        <span class="w-2 h-2 rounded-full bg-red-500"></span>
-        <span>Video Intro</span>
-      </a>
-      <a href="#case-studies" class="mobile-nav-link px-4 py-3 rounded-lg text-amber-300 hover:text-amber-200 hover:bg-slate-800 text-base font-medium">Verified Case Studies</a>
-      <a href="#traps" class="mobile-nav-link px-4 py-3 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 text-base font-medium">5 Budget Wasters</a>
-      <a href="#system" class="mobile-nav-link px-4 py-3 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 text-base font-medium">4-Pillar System</a>
-      <a href="#about-consultant" class="mobile-nav-link px-4 py-3 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 text-base font-medium">Why Me</a>
-      <a href="#calculator" class="mobile-nav-link px-4 py-3 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 text-base font-medium">ROI Calculator</a>
-      <a href="#faq" class="mobile-nav-link px-4 py-3 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 text-base font-medium">FAQ</a>
-      <div class="pt-2 flex flex-col gap-2">
-        <a href="#audit-form" class="mobile-nav-link w-full btn-emerald-primary bg-[#00c982] hover:bg-[#00d084] text-white font-bold py-3 rounded-lg flex items-center justify-center space-x-1.5 text-center text-[0.95rem] shadow-[0_0_25px_rgba(0,201,130,0.55)]">
-          <span>Book a Free Audit</span>
-          <svg class="w-4 h-4 stroke-[2.5]" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
-        </a>
-        <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi/chauffeur%20fleet%20operator." target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 text-center text-xs font-semibold flex items-center justify-center space-x-1.5">
-          <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-          <span>Chat on WhatsApp Directly</span>
-        </a>
-      </div>
-    </div>
+  <header class="top" id="navbar">
+    <a class="brand" href="/"><img src="/images/logo/logo-color-on-dark.svg" width="209" height="42" alt="PPC Mostafiz home"></a>
+    <nav class="nav" id="siteNav" aria-label="Main">
+      <a href="/">Home</a>
+      <a href="#benefits">Benefits</a>
+      <a href="#case-studies">Results</a>
+      <a href="#system">Campaigns</a>
+      <a href="#calculator">Calculator</a>
+      <a href="#audit">Free audit</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="chat" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer"><span class="round"><svg class="ico" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222c0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222c0-59.3-25.2-115-67.1-157m-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4l-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2c0-101.7 82.8-184.5 184.6-184.5c49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6m101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18c-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66c-5.7-9.8 5.7-9.1 16.3-30.3c1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5c-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8c35.2 15.2 49 16.5 66.6 13.9c10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6"/></svg></span><span>Chat on WhatsApp</span></a>
+    <button class="menu-btn" id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
   </header>
 
-  <main class="relative z-10">
-
-    <!-- 1. HERO SECTION -->
-    <section class="relative pt-12 pb-20 md:pt-16 md:pb-28 overflow-hidden bg-mesh-taxi">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
-          <!-- Left Column: Copy & Proposition -->
-          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-            
-            <!-- Niche Badge -->
-            <div class="inline-flex items-center space-x-2.5 px-3.5 py-1.5 rounded-full border border-amber-500/40 bg-amber-950/40 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide">
-              <span class="flex h-2 w-2 relative">
-                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
-              </span>
-              <span>EXCLUSIVELY FOR TAXI, PRIVATE HIRE & AIRPORT TRANSFER FLEETS</span>
-            </div>
-
-            <!-- Headline -->
-            <h1 class="text-3xl sm:text-5xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight text-white leading-[1.12]">
-              Google Ads for Taxi &amp; Airport Transfer Companies.
-              <span class="block mt-2 text-gradient-amber">Fill Your Fleet with High-Ticket Airport Transfers & Direct Calls.</span>
-            </h1>
-
-            <!-- Subhead -->
-            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
-              Most generic marketing agencies burn 40%+ of your daily budget on people searching for taxi driver jobs and out-of-area clicks. I build battle-tested Google Ads campaigns designed specifically for 3 to 50+ vehicle fleets—delivering direct dispatch calls, lucrative airport runs, and corporate accounts while blocking click fraud.
-            </p>
-
-            <!-- Dual CTA Action -->
-            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
-              <a href="#audit-form" class="btn-emerald-primary w-full sm:w-auto bg-[#00c982] hover:bg-[#00d084] text-white font-bold text-base px-7 py-4 rounded-lg flex items-center justify-center space-x-2.5 shadow-[0_0_25px_rgba(0,201,130,0.55)] hover:shadow-[0_0_35px_rgba(0,201,130,0.8)] transition-all hover:brightness-105 active:scale-95 group">
-                <span>Claim Free 48-Hour Fleet Audit</span>
-                <svg class="w-5 h-5 stroke-[2.5] group-hover:translate-x-1 transition-transform" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-              </a>
-
-              <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi%20fleet%20operator.%20Let's%20discuss%20PPC%20for%20my%20company." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-4 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-white border border-slate-700 hover:border-emerald-500/50 font-semibold text-sm flex items-center justify-center space-x-2 transition-all">
-                <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-                <span>Direct WhatsApp Chat</span>
-              </a>
-            </div>
-
-            <!-- Trust proof bullet tags -->
-            <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-y-2 gap-x-6 text-xs text-slate-400">
-              <div class="flex items-center space-x-1.5">
-                <svg class="w-4 h-4 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
-                <span>2,500+ Taxi Negative Keywords Ready</span>
-              </div>
-              <div class="flex items-center space-x-1.5">
-                <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7" /><polyline points="16 17 22 17 22 11" /></svg>
-                <span>-42% Avg. Cost Per Booking Call</span>
-              </div>
-              <div class="flex items-center space-x-1.5">
-                <svg class="w-4 h-4 text-blue-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
-                <span>100% Account Ownership (No Lock-In)</span>
-              </div>
-            </div>
-
-            <!-- Consultant Trust Card with Mostafizur's Photo -->
-            <div class="pt-3">
-              <div class="glass-card p-4 sm:p-4.5 rounded-2xl border border-amber-500/30 bg-slate-900/85 flex items-center space-x-4 max-w-xl mx-auto lg:mx-0 shadow-xl">
-                <div class="relative w-16 h-16 sm:w-18 sm:h-18 rounded-2xl overflow-hidden border-2 border-amber-500/60 shadow-lg bg-[#0b0f19] flex-shrink-0 group">
-                  <img 
-                    src="/images/mostafizur-rahman.webp?v=2" width="760" height="799" alt="Mostafizur Rahman - Taxi Google Ads Specialist" 
-                    class="w-full h-full object-cover object-top filter drop-shadow group-hover:scale-105 transition-transform duration-300"
-                  >
-                  <span class="absolute bottom-1 right-1 w-3.5 h-3.5 rounded-full bg-emerald-400 border-2 border-[#0b0f19] shadow" title="Online & Available for Fleets"></span>
-                </div>
-                <div class="text-left flex-1 min-w-0">
-                  <div class="flex items-center space-x-2 flex-wrap">
-                    <p class="text-sm sm:text-base font-bold text-white tracking-tight">Mostafizur Rahman</p>
-                    <span class="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-500/15 text-blue-400 border border-blue-500/30">
-                      <svg class="w-3 h-3 mr-1 text-blue-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></svg>
-                      Google Ads Partner
-                    </span>
-                  </div>
-                  <p class="text-xs text-amber-400 font-semibold mt-0.5">Senior Taxi & Private Hire Growth Specialist</p>
-                  <p class="text-[11px] text-slate-300 mt-1 line-clamp-1">Direct 1-on-1 account architect • $500K+ ad spend managed • 4.6x average ROAS</p>
-                </div>
-              </div>
-            </div>
-
+  <main>
+    <section class="hero taxi-hero" id="hero">
+      <div class="wrap">
+        <div class="pitch">
+          <p class="eye">For taxi, private hire and chauffeur fleets</p>
+          <h1>Google Ads for taxi and airport transfer <span>companies</span></h1>
+          <p class="lead">Get more direct dispatch calls and pre-booked airport runs, without paying for driver-job searches or riders outside your area.</p>
+          <div class="actions">
+            <a class="btn" href="#audit-form">Get a free fleet audit</a>
+            <a class="play-link" href="#case-studies"><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></g></svg></span>See the Montreal results</a>
           </div>
-
-          <!-- Right Column: Auto-playing Hero Video & Live Taxi Campaign Proof -->
-          <div class="lg:col-span-5 relative space-y-4">
-            <div class="relative mx-auto max-w-md lg:max-w-none">
-              
-              <!-- Ambient Halo Glow -->
-              <div class="absolute -inset-1.5 bg-gradient-to-r from-amber-600 via-emerald-500 to-blue-600 rounded-3xl blur-2xl opacity-40 -z-10"></div>
-
-              <!-- Main Card containing Autoplay Video -->
-              <div class="relative rounded-3xl bg-[#0f172a]/95 border border-amber-500/40 p-3.5 sm:p-5 shadow-2xl space-y-4">
-                
-                <!-- Video Header with Live Pulse and Autoplay Tag -->
-                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                  <div class="flex items-center space-x-2.5">
-                    <span class="relative flex h-3 w-3">
-                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
-                      <span class="relative inline-flex rounded-full h-3 w-3 bg-red-500"></span>
-                    </span>
-                    <div>
-                      <p class="text-xs sm:text-sm font-bold text-white flex items-center gap-1.5">
-                        Live Fleet PPC Strategy Video
-                        <span class="hidden sm:inline text-amber-400 font-mono text-[10px]">• 1080p</span>
-                      </p>
-                      <p class="text-[10px] text-slate-400">How We Scale Taxi & Private Hire Fleets</p>
-                    </div>
-                  </div>
-                  <span class="px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 flex items-center gap-1">
-                    <svg class="w-2.5 h-2.5 fill-current" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3" /></svg>
-                    <span>Autoplay</span>
-                  </span>
-                </div>
-
-                <!-- Video Frame with Autoplay Enabled (Muted for Browser Compliance) -->
-                <div class="relative w-full aspect-video rounded-2xl overflow-hidden bg-[#070a12] border border-amber-500/30 shadow-2xl">
-                  <iframe 
-                    id="taxiHeroVideo"
-                    class="w-full h-full border-0 rounded-2xl bg-cover bg-center" style="background-image:url(/images/youtube-video-thumb.webp)"
-                    data-src="https://www.youtube.com/embed/Pobp8ena5Hg?autoplay=1&mute=1&playsinline=1&enablejsapi=1&rel=0&loop=1&playlist=Pobp8ena5Hg" 
-                    title="Google Ads Strategy for Taxi Fleets - Mostafizur Rahman" 
-                    frameborder="0"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen
-                  ></iframe>
-                </div>
-
-                <!-- Video Controls & Audio Unmute Bar -->
-                <div class="p-2.5 rounded-xl bg-[#0b0f19] border border-slate-800 flex items-center justify-between text-xs">
-                  <div class="flex items-center space-x-2 text-slate-300">
-                    <svg class="w-4 h-4 text-amber-400 animate-pulse" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /><path d="M16 9a5 5 0 0 1 0 6" /><path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></svg>
-                    <span class="text-[11px] text-slate-300 font-medium">Click video to unmute & control audio</span>
-                  </div>
-                  <a 
-                    href="https://www.youtube.com/@ppcmostafiz?sub_confirmation=1" 
-                    target="_blank" 
-                    rel="noopener noreferrer" 
-                    class="text-red-400 hover:text-red-300 font-bold text-[11px] flex items-center gap-1 px-2.5 py-1 rounded-lg bg-red-500/10 hover:bg-red-500/20 border border-red-500/30 transition-all"
-                  >
-                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-                    <span>Subscribe</span>
-                    <svg class="w-3 h-3" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
-                  </a>
-                </div>
-
-                <!-- 4 Real-World Fleet KPI Cards directly below Video -->
-                <div class="grid grid-cols-2 gap-2.5 pt-1">
-                  
-                  <div class="p-3 rounded-xl bg-[#0b0f19] border border-slate-800 space-y-0.5">
-                    <span class="text-[10px] text-slate-400 font-medium">Inbound Dispatch Calls</span>
-                    <div class="flex items-baseline space-x-1.5">
-                      <span class="text-xl font-extrabold text-white">428</span>
-                      <span class="text-xs font-semibold text-emerald-400 flex items-center">
-                        <svg class="w-3 h-3 mr-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>+68%
-                      </span>
-                    </div>
-                    <span class="text-[9px] text-slate-500 block">Passenger phone bookings</span>
-                  </div>
-
-                  <div class="p-3 rounded-xl bg-[#0b0f19] border border-slate-800 space-y-0.5">
-                    <span class="text-[10px] text-slate-400 font-medium">Cost Per Booked Call</span>
-                    <div class="flex items-baseline space-x-1.5">
-                      <span class="text-xl font-extrabold text-emerald-400">£6.80</span>
-                      <span class="text-xs font-semibold text-emerald-400 flex items-center">
-                        <svg class="w-3 h-3 mr-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7" /><polyline points="16 17 22 17 22 11" /></svg>-44%
-                      </span>
-                    </div>
-                    <span class="text-[9px] text-slate-500 block">Down from £12.20 avg</span>
-                  </div>
-
-                  <div class="p-3 rounded-xl bg-[#0b0f19] border border-slate-800 space-y-0.5">
-                    <span class="text-[10px] text-slate-400 font-medium">Airport Bookings</span>
-                    <div class="flex items-baseline space-x-1.5">
-                      <span class="text-xl font-extrabold text-amber-400">184</span>
-                      <span class="text-xs font-semibold text-amber-400">+122%</span>
-                    </div>
-                    <span class="text-[9px] text-slate-500 block">Avg. fare £85 – £140</span>
-                  </div>
-
-                  <div class="p-3 rounded-xl bg-[#0b0f19] border border-slate-800 space-y-0.5">
-                    <span class="text-[10px] text-slate-400 font-medium">Competitor Clicks Blocked</span>
-                    <div class="flex items-baseline space-x-1.5">
-                      <span class="text-xl font-extrabold text-blue-400">1,420</span>
-                      <span class="text-xs font-semibold text-blue-400">Shielded</span>
-                    </div>
-                    <span class="text-[9px] text-slate-500 block">£2,100+ budget saved</span>
-                  </div>
-
-                </div>
-
-                <!-- Verified Specialist Footer -->
-                <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between text-xs">
-                  <div class="flex items-center space-x-1.5 text-slate-300">
-                    <svg class="w-3.5 h-3.5 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" /><path d="m9 11 3 3L22 4" /></svg>
-                    <span class="font-medium text-[11px]">Verified Mostafizur Campaign Blueprint</span>
-                  </div>
-                  <a href="#audit-form" class="text-amber-400 hover:text-amber-300 font-bold text-[11px] flex items-center gap-1">
-                    <span>Audit My Fleet</span>
-                    <svg class="w-3 h-3" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
-                  </a>
-                </div>
-
-              </div>
-            </div>
-          </div>
-
+          <p class="assure">Free, with no obligation. You keep full ownership of your ad account.</p>
+          <div class="find"><span id="findLabel">Find me on</span><ul aria-labelledby="findLabel"><li><a href="https://www.fiverr.com/mostafizur_ovi" target="_blank" rel="noopener noreferrer"><span class="mark" style="background: #148a4f"><svg style="width: 22px; height: 22px" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.004 15.588a.995.995 0 1 0 .002-1.99.995.995 0 0 0-.002 1.99zm-.996-3.705h-.85c-.546 0-.84.41-.84 1.092v2.466h-1.61v-3.558h-.684c-.547 0-.84.41-.84 1.092v2.466h-1.61v-4.874h1.61v.74c.264-.574.626-.74 1.163-.74h1.972v.74c.264-.574.625-.74 1.162-.74h.527v1.316zm-6.786 1.501h-3.359c.088.546.43.858 1.006.858.43 0 .732-.175.83-.487l1.425.4c-.351.848-1.22 1.364-2.255 1.364-1.748 0-2.549-1.355-2.549-2.515 0-1.14.703-2.505 2.45-2.505 1.856 0 2.471 1.384 2.471 2.408 0 .224-.01.37-.02.477zm-1.562-.945c-.04-.42-.342-.81-.889-.81-.508 0-.81.225-.908.81h1.797zM7.508 15.44h1.416l1.767-4.874h-1.62l-.86 2.837-.878-2.837H5.72l1.787 4.874zm-6.6 0H2.51v-3.558h1.524v3.558h1.591v-4.874H2.51v-.302c0-.332.235-.536.606-.536h.918V8.412H2.85c-1.162 0-1.943.712-1.943 1.755v.4H0v1.316h.908v3.558z"/></svg></span>Fiverr</a></li><li><a href="https://www.upwork.com/freelancers/~01dca89d4973e5491c" target="_blank" rel="noopener noreferrer"><span class="mark" style="background: #108a00"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg></span>Upwork</a></li><li><a href="https://www.linkedin.com/in/ppcmostafiz/" target="_blank" rel="noopener noreferrer"><span class="mark" style="background: #0a66c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>LinkedIn</a></li><li><a href="https://www.youtube.com/@ppcmostafiz" target="_blank" rel="noopener noreferrer"><span class="mark" style="background: #f00000"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span>YouTube</a></li></ul></div>
         </div>
-
-        <!-- Trust Proof Numbers Strip -->
-        <div class="mt-16 pt-8 border-t border-[#1f293d]/80 grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
-          
-          <div class="glass-card p-5 rounded-2xl space-y-1">
-            <div class="text-3xl sm:text-4xl font-extrabold text-white">
-              $500K+
-            </div>
-            <p class="text-xs sm:text-sm font-semibold text-slate-300">Ad Spend Managed</p>
-            <p class="text-[11px] text-slate-500">Google Ads & Performance Funnels</p>
-          </div>
-
-          <div class="glass-card p-5 rounded-2xl space-y-1">
-            <div class="text-3xl sm:text-4xl font-extrabold text-amber-400">
-              2,500+
-            </div>
-            <p class="text-xs sm:text-sm font-semibold text-slate-300">Negative Keywords</p>
-            <p class="text-[11px] text-slate-500">Ready-made taxi blacklist shield</p>
-          </div>
-
-          <div class="glass-card p-5 rounded-2xl space-y-1">
-            <div class="text-3xl sm:text-4xl font-extrabold text-emerald-400">
-              4.6x
-            </div>
-            <p class="text-xs sm:text-sm font-semibold text-slate-300">Average ROAS</p>
-            <p class="text-[11px] text-slate-500">On airport & scheduled transfers</p>
-          </div>
-
-          <div class="glass-card p-5 rounded-2xl space-y-1">
-            <div class="text-3xl sm:text-4xl font-extrabold text-blue-400">
-              100%
-            </div>
-            <p class="text-xs sm:text-sm font-semibold text-slate-300">Account Ownership</p>
-            <p class="text-[11px] text-slate-500">No hostage accounts, ever</p>
-          </div>
-
+        <div class="figure">
+          <img class="me" src="/images/mostafizur-rahman.webp?v=2" width="760" height="799" alt="Mostafizur Rahman, Google Ads specialist for taxi fleets" fetchpriority="high">
+          <div class="ad" aria-hidden="true"><p class="bar1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg>airport taxi near me</p><small>Sponsored</small><b>Your taxi company</b><span>Fixed airport fares</span><em><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></g></svg>Call dispatch</em></div>
+          <a class="stat s1" href="#case-studies"><span>Phone calls</span><b data-count="1950">1,950</b><svg viewBox="0 0 200 74" role="img" aria-label="Weekly phone calls, February to July 2025"><polyline points="0,69 8,69 15,69 23,62 31,56 38,44 46,51 54,29 61,7 69,34 77,42 85,38 92,41 100,32 108,23 116,40 123,45 131,55 138,53 146,56 154,59 162,59 169,56 177,59 185,54 192,59 200,66"/></svg><small>Montreal taxi client,<br>Feb to Jul 2025</small></a>
+          <a class="stat s2" href="#case-studies"><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></g></svg></span><span><b data-count="4.92" data-prefix="$">$4.92</b>average cost per call</span></a>
         </div>
-
       </div>
     </section>
 
-    <!-- 2. SECTION: REAL FLEET CASE STUDIES -->
-    <section id="case-studies" class="py-20 md:py-28 relative border-t border-[#1f293d]/60 bg-[#070a12]/50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold uppercase tracking-wider">
-            Verified Results
-          </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-            Real Taxi & Chauffeur Fleet Results
-          </h2>
-          <p class="text-base sm:text-lg text-slate-300">
-            See how our specialized Google Ads frameworks transformed booking volumes and slashed customer acquisition costs for private hire fleets.
-          </p>
+    <section class="section paper" id="benefits">
+      <div class="wrap">
+        <div class="head"><p class="eye">What you gain</p><h2>More of the rides you want, less wasted spend</h2><p class="lead">Good ads do more than bring clicks. They bring dispatch the right passengers at the right time.</p></div>
+        <div class="gains">
+          <article class="gain"><img src="/images/taxi/passenger-calling-taxi.webp" width="960" height="600" loading="lazy" alt="Smiling passenger on the phone, waving down a taxi"><div><h3>Calls from real passengers</h3><p>Dispatch talks to people who need a ride in your area, not to job seekers or wrong numbers.</p></div></article>
+          <article class="gain"><img src="/images/taxi/airport-passenger.webp" width="960" height="600" loading="lazy" alt="Traveller with a suitcase checking her phone outside an airport"><div><h3>Airport runs booked ahead</h3><p>Fill tomorrow with higher fares today, so your drivers know where they are going.</p></div></article>
+          <article class="gain"><img src="/images/taxi/taxi-at-night.webp" width="960" height="600" loading="lazy" alt="Yellow taxi driving through a city at night"><div><h3>Fewer empty hours</h3><p>Ads push harder when you have cars free and ease off when every driver is busy.</p></div></article>
+          <article class="gain"><img src="/images/taxi/business-passenger.webp" width="960" height="600" loading="lazy" alt="Two business passengers walking to a black executive car"><div><h3>Regular business accounts</h3><p>Reach the hotels, offices and event planners who can book with you week after week.</p></div></article>
         </div>
-
-        <div class="space-y-12">
-          
-          <!-- FEATURED CASE STUDY: Montreal Airport & Fleet Operator (Real Google Ads Dashboard & Client Proof) -->
-          <div class="glass-card p-6 sm:p-10 rounded-3xl border border-amber-500/40 relative shadow-2xl bg-gradient-to-b from-[#111827] via-[#0f172a] to-[#0b0f19]">
-            
-            <!-- Top Badges & Title -->
-            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-800 pb-6">
-              <div>
-                <div class="flex items-center space-x-2.5 flex-wrap gap-y-1">
-                  <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-amber-500/20 text-amber-300 border border-amber-500/30 flex items-center gap-1.5">
-                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
-                    Verified Live Client Campaign
-                  </span>
-                  <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
-                    Feb 1 – Jul 29, 2025
-                  </span>
-                  <span class="text-xs text-slate-400">
-                    North America • Canada (YUL Airport & Metropolitan)
-                  </span>
-                </div>
-                <h3 class="text-2xl sm:text-3xl font-extrabold text-white mt-2.5">
-                  Montreal Airport Taxi & Fleet Operator — 1,950 Phone Calls at $0.87 Avg. CPC
-                </h3>
-              </div>
-              <div class="flex-shrink-0 flex items-center space-x-2">
-                <span class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 flex items-center gap-1.5 shadow-lg shadow-emerald-500/10">
-                  <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /><path d="M14.05 2a9 9 0 0 1 8 7.94" /><path d="M14.05 6A5 5 0 0 1 18 10" /></svg>
-                  <span>~$4.92 Cost Per Call</span>
-                </span>
-              </div>
-            </div>
-
-            <!-- 4 Verified Metrics from Google Ads Overview -->
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3.5 sm:gap-4 my-8">
-              
-              <div class="p-4 sm:p-5 rounded-2xl bg-[#0b0f19] border-l-4 border-l-blue-500 border border-slate-800 shadow-lg space-y-1">
-                <span class="text-xs text-slate-400 font-medium uppercase tracking-wider">Total Ad Clicks</span>
-                <div class="text-2xl sm:text-3xl font-extrabold text-blue-400 tracking-tight">11K</div>
-                <span class="text-[11px] text-slate-500">11,000 high-intent passengers</span>
-              </div>
-
-              <div class="p-4 sm:p-5 rounded-2xl bg-[#0b0f19] border-l-4 border-l-red-500 border border-slate-800 shadow-lg space-y-1">
-                <span class="text-xs text-slate-400 font-medium uppercase tracking-wider">Direct Phone Calls</span>
-                <div class="text-2xl sm:text-3xl font-extrabold text-red-400 tracking-tight">1.95K</div>
-                <span class="text-[11px] text-slate-500">1,950 ready-to-ride callers</span>
-              </div>
-
-              <div class="p-4 sm:p-5 rounded-2xl bg-[#0b0f19] border-l-4 border-l-amber-500 border border-slate-800 shadow-lg space-y-1">
-                <span class="text-xs text-slate-400 font-medium uppercase tracking-wider">Average CPC</span>
-                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400 tracking-tight">$0.87</div>
-                <span class="text-[11px] text-slate-500">Ultra-low click cost</span>
-              </div>
-
-              <div class="p-4 sm:p-5 rounded-2xl bg-[#0b0f19] border-l-4 border-l-emerald-500 border border-slate-800 shadow-lg space-y-1">
-                <span class="text-xs text-slate-400 font-medium uppercase tracking-wider">Total Ad Spend</span>
-                <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 tracking-tight">$9.6K</div>
-                <span class="text-[11px] text-slate-500">Over 6 months of scaling</span>
-              </div>
-
-            </div>
-
-            <!-- Visual Proof Gallery: Dashboard Screenshot + Client Fleet Images -->
-            <div class="space-y-6 pt-2">
-              
-              <!-- Primary Visual: The Real Google Ads Overview Dashboard -->
-              <div class="space-y-2">
-                <div class="flex items-center justify-between text-xs text-slate-300">
-                  <span class="font-bold text-white flex items-center gap-1.5">
-                    <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.801 10A10 10 0 1 1 17 3.335" /><path d="m9 11 3 3L22 4" /></svg>
-                    Google Ads Account Performance Proof (All Campaigns • Custom Feb 1 – Jul 29, 2025)
-                  </span>
-                  <span class="text-slate-400 font-mono text-[11px]">Direct Client Export</span>
-                </div>
-
-                <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 bg-[#070a12] shadow-2xl group">
-                  <img 
-                    src="/images/case-studies/montreal-taxi-google-ads-dashboard.png" width="946" height="268" loading="lazy" alt="Google Ads Overview: 11K Clicks, 1.95K Phone Calls, $0.87 Avg CPC, $9.6K Cost" 
-                    class="w-full h-auto object-contain rounded-2xl transition-transform duration-300 group-hover:scale-[1.01]"
-                  >
-                  <div class="absolute bottom-2 right-2 px-3 py-1 rounded-lg bg-black/80 backdrop-blur-md text-[10px] text-slate-300 border border-slate-700">
-                    Live Google Ads Verified
-                  </div>
-                </div>
-              </div>
-
-              <!-- Supporting Visuals Grid: Client Fleet at Airport & Branded Services -->
-              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-3">
-                
-                <!-- Airport Terminal Visual -->
-                <div class="space-y-2">
-                  <div class="relative rounded-xl overflow-hidden border border-slate-800 bg-[#0b0f19] aspect-[16/10] group">
-                    <img 
-                      src="/images/case-studies/montreal-airport-taxi-fleet.webp" width="1024" height="464" loading="lazy" alt="Airport Taxi at Montreal Pierre Elliott Trudeau Airport (YUL)" 
-                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    >
-                    <div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/75 backdrop-blur text-[10px] text-amber-300 font-semibold border border-amber-500/20">
-                      Airport Terminal (YUL) Runs
-                    </div>
-                  </div>
-                  <p class="text-[11px] text-slate-400 leading-snug">
-                    Dedicated funnels targeting inbound passengers arriving at Pierre Elliott Trudeau International Airport.
-                  </p>
-                </div>
-
-                <!-- 21+ Years Fleet Lineup -->
-                <div class="space-y-2">
-                  <div class="relative rounded-xl overflow-hidden border border-slate-800 bg-[#0b0f19] aspect-[16/10] group">
-                    <img 
-                      src="/images/case-studies/taxi-fleet-lineup-montreal.jpg" width="941" height="486" loading="lazy" alt="Fleet Lineup - 21+ Years Experience in Montreal" 
-                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    >
-                    <div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/75 backdrop-blur text-[10px] text-emerald-300 font-semibold border border-emerald-500/20">
-                      21+ Years Experience Fleet
-                    </div>
-                  </div>
-                  <p class="text-[11px] text-slate-400 leading-snug">
-                    Full fleet deployment across day and night shifts, scaling dispatch capacity with zero idle driver time.
-                  </p>
-                </div>
-
-                <!-- Services Grid (Airport, Parcel, 24/7) -->
-                <div class="space-y-2">
-                  <div class="relative rounded-xl overflow-hidden border border-slate-800 bg-[#0b0f19] aspect-[16/10] group">
-                    <img 
-                      src="/images/case-studies/taxi-services-airport-transfers.jpg" width="953" height="495" loading="lazy" alt="Direction l'aéroport, livraison de colis & 24/7 taxi service" 
-                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                    >
-                    <div class="absolute bottom-2 left-2 px-2.5 py-1 rounded-md bg-black/75 backdrop-blur text-[10px] text-blue-300 font-semibold border border-blue-500/20">
-                      High-Margin Transfer Niches
-                    </div>
-                  </div>
-                  <p class="text-[11px] text-slate-400 leading-snug">
-                    Campaigns structured around high-value luggage transfers, courier deliveries, and scheduled bookings.
-                  </p>
-                </div>
-
-              </div>
-
-            </div>
-
-            <!-- Strategy & Execution Blueprint for This Fleet -->
-            <div class="pt-6 border-t border-slate-800/80 mt-6 grid grid-cols-1 md:grid-cols-2 gap-6 text-xs text-slate-300">
-              <div class="space-y-3">
-                <h4 class="text-sm font-bold text-white flex items-center gap-1.5">
-                  <svg class="w-4 h-4 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg>
-                  Key Scaling Pillars Deployed
-                </h4>
-                <ul class="space-y-2 text-slate-300">
-                  <li class="flex items-start space-x-2">
-                    <svg class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                    <span><strong>Dual-Language English & French Campaigns:</strong> Separate intent ad groups capturing both local French-speaking riders ("commander un taxi aéroport") and international travelers ("Montreal airport cab").</span>
-                  </li>
-                  <li class="flex items-start space-x-2">
-                    <svg class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                    <span><strong>Flight Arrival Peak Dayparting:</strong> Bid multipliers dialed up during evening flight arrival surges at YUL to capture high-fare airport return rides.</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div class="space-y-3">
-                <h4 class="text-sm font-bold text-white flex items-center gap-1.5">
-                  <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
-                  Budget Protection & Click Fraud Prevention
-                </h4>
-                <ul class="space-y-2 text-slate-300">
-                  <li class="flex items-start space-x-2">
-                    <svg class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                    <span><strong>Job Seeker Blacklist:</strong> Saved an estimated $3,200+ by aggressively filtering out job inquiries, driver permit searches, and gig-economy queries.</span>
-                  </li>
-                  <li class="flex items-start space-x-2">
-                    <svg class="w-3.5 h-3.5 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                    <span><strong>Mobile Call-Only Focus:</strong> 85% of ad spend channeled directly into instant phone calls, achieving a record-breaking $4.92 acquisition cost per phone lead.</span>
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- CTA Bar inside Featured Study -->
-            <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
-              <div class="flex items-center space-x-2 text-xs text-slate-300">
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-                <span>Want similar phone call volume for your taxi fleet?</span>
-              </div>
-              <a href="#audit-form" class="btn-emerald-primary px-6 py-3 rounded-xl font-bold text-xs sm:text-sm flex items-center space-x-2 shadow-lg shadow-emerald-500/20">
-                <span>Audit My Fleet Like This Case Study</span>
-                <svg class="w-4 h-4 stroke-[2.5]" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-              </a>
-            </div>
-
-          </div>
-
-          <!-- Supporting Case Studies Grid (2 Columns) -->
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            
-            <!-- Case Study 2: Airport Transfer Specialist -->
-            <div class="glass-card p-8 rounded-3xl border border-slate-800 space-y-6">
-              <div class="flex items-center justify-between">
-                <div>
-                  <span class="text-xs font-bold uppercase tracking-wider text-amber-400">Airport Transfer & Chauffeur Fleet</span>
-                  <h3 class="text-2xl font-bold text-white mt-1">28-Vehicle Airport Transfer Specialist</h3>
-                </div>
-                <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
-                  5.4x ROAS
-                </span>
-              </div>
-
-              <div class="space-y-3 text-sm text-slate-300">
-                <p>
-                  <strong>The Challenge:</strong> The fleet was spending £3,400/month on Google Ads with an outside generalist agency. CPA was £24.50, and 60% of calls were low-fare $10 city hops that drivers hated doing during peak airport flight windows.
-                </p>
-                <p>
-                  <strong>The Solution:</strong> We restructured their Google Ads into 3 distinct intent tiers, installed our 2,500+ negative keyword shield, and created dedicated high-converting airport transfer landing pages with fixed-rate transparency and flight tracking guarantees.
-                </p>
-              </div>
-
-              <div class="grid grid-cols-3 gap-3 pt-4 border-t border-slate-800">
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Cost Per Booking</span>
-                  <span class="text-xl font-extrabold text-emerald-400">£8.20</span>
-                  <span class="text-[10px] text-slate-500 block">Down from £24.50</span>
-                </div>
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Airport Transfers</span>
-                  <span class="text-xl font-extrabold text-amber-400">290/mo</span>
-                  <span class="text-[10px] text-slate-500 block">+240% increase</span>
-                </div>
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Monthly Revenue</span>
-                  <span class="text-xl font-extrabold text-white">£26,800</span>
-                  <span class="text-[10px] text-slate-500 block">From airport runs</span>
-                </div>
-              </div>
-
-              <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 italic">
-                "Mostafiz completely turned our PPC around. We stopped getting useless driver applications and out-of-town calls, and our Heathrow and Gatwick bookings exploded." — Operations Director
-              </div>
-            </div>
-
-            <!-- Case Study 3: Regional Private Hire Fleet -->
-            <div class="glass-card p-8 rounded-3xl border border-slate-800 space-y-6">
-              <div class="flex items-center justify-between">
-                <div>
-                  <span class="text-xs font-bold uppercase tracking-wider text-blue-400">Regional Private Hire Fleet</span>
-                  <h3 class="text-2xl font-bold text-white mt-1">15-Car 24/7 Local Cab Service</h3>
-                </div>
-                <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-400 border border-blue-500/30">
-                  4.8x ROAS
-                </span>
-              </div>
-
-              <div class="space-y-3 text-sm text-slate-300">
-                <p>
-                  <strong>The Challenge:</strong> Local competitors were clicking their ads every morning, depleting their $1,800 monthly budget before noon. Dispatch was receiving calls from 25 miles away that they had to decline.
-                </p>
-                <p>
-                  <strong>The Solution:</strong> Applied strict radius-based "Presence Only" geo-targeting, set automated IP exclusion rules, shifted 70% of spend to Call-Only ads on mobile devices, and implemented dayparted bid boosts for nightlife and commuter rush hours.
-                </p>
-              </div>
-
-              <div class="grid grid-cols-3 gap-3 pt-4 border-t border-slate-800">
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Inbound Calls</span>
-                  <span class="text-xl font-extrabold text-emerald-400">520/mo</span>
-                  <span class="text-[10px] text-slate-500 block">+180% surge</span>
-                </div>
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Invalid Clicks Blocked</span>
-                  <span class="text-xl font-extrabold text-blue-400">940+</span>
-                  <span class="text-[10px] text-slate-500 block">Competitor defense</span>
-                </div>
-                <div class="p-3 rounded-xl bg-[#0b0f19] text-center">
-                  <span class="text-[11px] text-slate-400 block">Driver Idle Time</span>
-                  <span class="text-xl font-extrabold text-amber-400">-38%</span>
-                  <span class="text-[10px] text-slate-500 block">Max fleet utilization</span>
-                </div>
-              </div>
-
-              <div class="p-4 rounded-xl bg-slate-900/60 border border-slate-800 text-xs text-slate-400 italic">
-                "Our dispatch phone now rings consistently with real customers who actually need rides in our licensing area. We stopped throwing money at Google's broad algorithms." — Fleet Owner
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-
+        <p class="center"><a class="btn" href="#audit-form">Get a free fleet audit</a></p>
       </div>
     </section>
 
-    <!-- 3. SECTION: THE 5 SILENT BUDGET KILLERS IN TAXI PPC -->
-    <section id="traps" class="py-20 md:py-28 relative border-t border-[#1f293d]/60 bg-[#070a12]/50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-red-500/10 text-red-400 border border-red-500/20 text-xs font-semibold uppercase tracking-wider">
-            Why 90% of Taxi Ads Fail
-          </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-            The 5 Silent Budget Killers Draining Your Taxi Ad Spend
-          </h2>
-          <p class="text-base sm:text-lg text-slate-300">
-            If you've run Google Ads before and felt like you burned money with little to show on your dispatch board, here is exactly where your budget leaked:
-          </p>
+    <section class="panel" id="case-studies">
+      <div class="wrap">
+        <dl class="results">
+          <div><dt>Phone calls</dt><dd>1.95K</dd></div>
+          <div><dt>Cost per call</dt><dd>$4.92</dd></div>
+          <div><dt>Average cost per click</dt><dd>$0.87</dd></div>
+          <div><dt>Total ad spend</dt><dd>$9.6K</dd></div>
+        </dl>
+        <div class="head"><p class="eye">Case study</p><h2>1,950 calls for a Montreal airport taxi fleet</h2>
+        <p class="lead">The fleet wanted passengers to phone its dispatch desk directly. Over six months, the account recorded about one call for every six clicks.</p></div>
+        <figure class="proof">
+          <div class="shot"><img src="/images/case-studies/montreal-taxi-google-ads-dashboard.png" width="946" height="268" loading="lazy" alt="Google Ads overview for February 1 to July 29, 2025: 11K clicks, 1.95K phone calls, $0.87 average CPC and $9.6K cost"></div>
+          <figcaption>Google Ads account overview, all campaigns, February 1 to July 29, 2025. Cost per call is total spend divided by phone calls.</figcaption>
+        </figure>
+        <div class="case-notes">
+          <div><h3>English and French</h3><p>Separate campaigns for searches like "Montreal airport cab" and "commander un taxi aéroport".</p></div>
+          <div><h3>Bids follow the flights</h3><p>Higher bids during evening arrival peaks, when airport fares are worth the most.</p></div>
+          <div><h3>Calls came first</h3><p>Most of the budget went to mobile call ads, with driver-job and permit searches blocked.</p></div>
         </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          
-          <!-- Trap 1 -->
-          <div class="glass-card p-7 rounded-2xl border-red-500/20 hover:border-red-500/40 relative space-y-4">
-            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 border border-red-500/20 flex items-center justify-center text-xl font-bold">
-              🚫
-            </div>
-            <h3 class="text-xl font-bold text-white">1. The "Driver Job Seeker" Bleed</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Without an ironclad negative keyword shield, broad match keywords trigger your ads for people searching <span class="text-red-400 font-mono text-xs">"taxi driver jobs"</span>, <span class="text-red-400 font-mono text-xs">"how to get private hire badge"</span>, or <span class="text-red-400 font-mono text-xs">"Uber driver login"</span>. You pay $4–$7 per click for someone wanting a job, not a ride.
-            </p>
-            <div class="pt-2 text-xs text-red-400 font-semibold flex items-center gap-1">
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
-              <span>Wastes 25%–35% of monthly budget</span>
-            </div>
-          </div>
-
-          <!-- Trap 2 -->
-          <div class="glass-card p-7 rounded-2xl border-red-500/20 hover:border-red-500/40 relative space-y-4">
-            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 border border-red-500/20 flex items-center justify-center text-xl font-bold">
-              ⚡
-            </div>
-            <h3 class="text-xl font-bold text-white">2. Competitor Clicks & Sabotage</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              In tight local markets, rival dispatchers and independent drivers deliberately tap on competitor Google Ads during morning hours to exhaust your daily budget by 11:30 AM. Without active IP exclusion and fraud fencing, your money vanishes before peak evening rush.
-            </p>
-            <div class="pt-2 text-xs text-red-400 font-semibold flex items-center gap-1">
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
-              <span>Causes early morning budget exhaustion</span>
-            </div>
-          </div>
-
-          <!-- Trap 3 -->
-          <div class="glass-card p-7 rounded-2xl border-red-500/20 hover:border-red-500/40 relative space-y-4">
-            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 border border-red-500/20 flex items-center justify-center text-xl font-bold">
-              💸
-            </div>
-            <h3 class="text-xl font-bold text-white">3. The $8 Short-Hop Trap</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Bidding aggressively on generic terms like <span class="text-red-400 font-mono text-xs">"taxi near me"</span> means paying $3.50 per click to win a $8 short grocery hop across town. Your drivers stay busy with low-margin runs while your fleet misses out on $80–$180 airport transfers.
-            </p>
-            <div class="pt-2 text-xs text-red-400 font-semibold flex items-center gap-1">
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
-              <span>High driver workload, low net profit</span>
-            </div>
-          </div>
-
-          <!-- Trap 4 -->
-          <div class="glass-card p-7 rounded-2xl border-red-500/20 hover:border-red-500/40 relative space-y-4">
-            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 border border-red-500/20 flex items-center justify-center text-xl font-bold">
-              📍
-            </div>
-            <h3 class="text-xl font-bold text-white">4. Out-of-Area Geo-Bleed</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Google Ads defaults to "Presence or Interest" targeting. This serves your ads to people 30 miles outside your service radius. Your phone rings, but dispatch has to reject the ride because it's too far. Google still counts that click as a "conversion" and charges you.
-            </p>
-            <div class="pt-2 text-xs text-red-400 font-semibold flex items-center gap-1">
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
-              <span>Wastes dispatcher time on unserviceable calls</span>
-            </div>
-          </div>
-
-          <!-- Trap 5 -->
-          <div class="glass-card p-7 rounded-2xl border-red-500/20 hover:border-red-500/40 relative space-y-4">
-            <div class="w-12 h-12 rounded-xl bg-red-500/10 text-red-400 border border-red-500/20 flex items-center justify-center text-xl font-bold">
-              ⏱️
-            </div>
-            <h3 class="text-xl font-bold text-white">5. Slow Mobile Landing Pages</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Over 75% of taxi searches happen on mobile phones in urgent scenarios (stranded at station, flight delayed, rainstorm). If your landing page takes 4+ seconds or forces users through a 10-field form, they immediately hit back and book Uber or the next cab on Google.
-            </p>
-            <div class="pt-2 text-xs text-red-400 font-semibold flex items-center gap-1">
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /><path d="M12 9v4" /><path d="M12 17h.01" /></svg>
-              <span>Loses ready-to-ride passengers in 3 seconds</span>
-            </div>
-          </div>
-
-          <!-- Solution Callout Card -->
-          <div class="glass-card p-7 rounded-2xl border-emerald-500/40 bg-emerald-950/20 relative space-y-4 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="w-12 h-12 rounded-xl bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center text-xl font-bold">
-                🛡️
-              </div>
-              <h3 class="text-xl font-bold text-white">How We Fix This in 48 Hours</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                I deploy my pre-built 2,500+ negative keyword library, set strict geographic presence fences, and segment your campaigns into immediate call-only funnels and high-fare airport routes.
-              </p>
-            </div>
-            <a href="#audit-form" class="btn-emerald-primary text-center py-3 rounded-lg text-sm font-bold flex items-center justify-center space-x-2">
-              <span>Audit Your Existing Account</span>
-              <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-            </a>
-          </div>
-
-        </div>
-
+        <p class="center"><a class="btn" href="#audit-form">Get an audit for my fleet</a></p>
       </div>
     </section>
 
-    <!-- 4. SECTION: THE 4-PILLAR TAXI GROWTH BLUEPRINT -->
-    <section id="system" class="py-20 md:py-28 relative border-t border-[#1f293d]/60">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-xs font-semibold uppercase tracking-wider">
-            The Proven System
-          </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-            The 4-Pillar Taxi Acquisition Blueprint
-          </h2>
-          <p class="text-base sm:text-lg text-slate-300">
-            Engineered exclusively for fleet operators to maximize dispatch phone calls and high-margin airport bookings while controlling cost-per-click.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-          
-          <!-- Pillar 1 -->
-          <div class="glass-card p-8 rounded-2xl relative space-y-5 hover:border-amber-500/40">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">
-                Pillar 01
-              </span>
-              <svg class="w-6 h-6 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5" /><path d="M8 3H3v5" /><path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3" /><path d="m15 9 6-6" /></svg>
-            </div>
-            <h3 class="text-2xl font-bold text-white">Intent-Separated Campaign Architecture</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              We never lump all search traffic into one generic campaign. We separate customer intent into three dedicated engines:
-            </p>
-            <ul class="space-y-2.5 text-xs text-slate-300">
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Emergency Call-Only Campaign:</strong> Targets riders who need a cab right now. Phone call clicks go directly to your dispatch desk.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Airport & Station Transfer Campaign:</strong> Targets high-fare routes with fixed pricing, flight monitoring, and meet-and-greet guarantees.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Corporate Chauffeur Funnel:</strong> Captures business travelers, hotel concierge referrals, and weekly billing accounts.</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Pillar 2 -->
-          <div class="glass-card p-8 rounded-2xl relative space-y-5 hover:border-amber-500/40">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">
-                Pillar 02
-              </span>
-              <svg class="w-6 h-6 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg>
-            </div>
-            <h3 class="text-2xl font-bold text-white">The 2,500+ Taxi Negative Keyword Shield</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Before your campaign goes live, we install my master blacklist built from managing transportation accounts across multiple countries:
-            </p>
-            <ul class="space-y-2.5 text-xs text-slate-300">
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Job & Recruitment Filter:</strong> Instantly blocks "hiring", "driver vacancies", "salary", "shift timings", and "PCO requirements".</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Public Transport & Alternative Transit:</strong> Excludes searches for "train times", "bus timetables", "subway maps", and "cheap coaches".</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Rideshare Customer Support:</strong> Stops users searching for "Uber lost phone number", "Lyft dispute", or "receipt reprint".</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Pillar 3 -->
-          <div class="glass-card p-8 rounded-2xl relative space-y-5 hover:border-amber-500/40">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">
-                Pillar 03
-              </span>
-              <svg class="w-6 h-6 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg>
-            </div>
-            <h3 class="text-2xl font-bold text-white">Terminal Geofencing & Peak Hour Dayparting</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              Taxis are an instantaneous business. We match your ad bids strictly to when and where your drivers have capacity to pick up riders:
-            </p>
-            <ul class="space-y-2.5 text-xs text-slate-300">
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Strict Presence Targeting:</strong> Locked to "People in your location"—never people outside who show vague interest.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Airport & Hotel Radius Rings:</strong> Higher bid multipliers placed on business hotels, railway terminals, and airport arrival corridors.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Capacity Dayparting:</strong> We throttle or boost bids automatically to match your fleet's active driver shift hours.</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Pillar 4 -->
-          <div class="glass-card p-8 rounded-2xl relative space-y-5 hover:border-amber-500/40">
-            <div class="flex items-center justify-between">
-              <span class="text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30">
-                Pillar 04
-              </span>
-              <svg class="w-6 h-6 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /><path d="M14.05 2a9 9 0 0 1 8 7.94" /><path d="M14.05 6A5 5 0 0 1 18 10" /></svg>
-            </div>
-            <h3 class="text-2xl font-bold text-white">Live Call Tracking & Competitor Fraud Protection</h3>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              We never report vanity metrics like "impressions" or "website clicks". We evaluate your campaigns on real revenue delivered to your fleet:
-            </p>
-            <ul class="space-y-2.5 text-xs text-slate-300">
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Qualified Call Tracking:</strong> Dynamic call tracking logs call durations (>60s) to prove actual passenger bookings.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Click-Fraud IP Exclusion:</strong> Automated software blocks repeated clicks from competitor devices and proxy networks.</span>
-              </li>
-              <li class="flex items-start space-x-2">
-                <svg class="w-4 h-4 text-emerald-400 flex-shrink-0 mt-0.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
-                <span><strong>Transparent Weekly Reports:</strong> Clear breakdown of exact cost per booked call, total airport runs, and net campaign ROAS.</span>
-              </li>
-            </ul>
-          </div>
-
-        </div>
-
+    <section class="notice" id="call-ads">
+      <div class="wrap cream">
+        <span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></svg></span>
+        <div><h2>Still running call-only ads? They stop showing in February 2027</h2><p>Google is retiring them, and many taxi accounts depend on them. I move fleets to responsive search ads with call assets, so passengers can still ring dispatch straight from the ad.</p></div>
+        <a class="btn dark" href="#audit-form">Check my account</a>
       </div>
     </section>
 
-    <!-- 5. SECTION: MEET YOUR TAXI PPC CONSULTANT -->
-    <section id="about-consultant" class="py-20 md:py-28 relative border-t border-[#1f293d]/60 bg-gradient-to-b from-[#0b0f19] via-[#0f172a]/60 to-[#0b0f19]">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
-          <!-- Left Column: High-Res Portrait of Mostafizur Rahman with Verified Badges -->
-          <div class="lg:col-span-5 relative">
-            <div class="relative mx-auto max-w-md lg:max-w-none">
-              
-              <!-- Subtle Amber Halo Glow -->
-              <div class="absolute -inset-2 bg-gradient-to-r from-amber-500/30 via-emerald-500/20 to-blue-500/30 rounded-3xl blur-2xl opacity-60"></div>
-
-              <!-- Main Portrait Card -->
-              <div class="relative rounded-3xl bg-[#0f172a] border border-amber-500/30 p-3 sm:p-4 shadow-2xl overflow-hidden group">
-                
-                <div class="relative rounded-2xl overflow-hidden bg-gradient-to-t from-[#0b0f19] via-[#111827] to-amber-950/20 aspect-[4/5] flex items-center justify-center">
-                  
-                  <img 
-                    src="/images/mostafizur-rahman.jpg" width="966" height="1024" loading="lazy" alt="Mostafizur Rahman - Senior Taxi PPC Growth Specialist" 
-                    class="w-full h-full object-cover object-center filter contrast-[1.05] brightness-95 group-hover:scale-105 transition-transform duration-500"
-                  >
-
-                  <!-- Gradient overlay for text contrast -->
-                  <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-transparent to-transparent opacity-80"></div>
-
-                  <!-- Top-Left Floating Badge: Google Ads Partner -->
-                  <div class="absolute top-3 left-3 glass-card px-3 py-1.5 rounded-xl border border-blue-500/40 shadow-xl flex items-center space-x-1.5 bg-[#0b0f19]/90 backdrop-blur-md">
-                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                    <span class="text-xs font-bold text-white flex items-center gap-1">
-                      Google Ads Partner
-                      <svg class="w-3.5 h-3.5 text-blue-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></svg>
-                    </span>
-                  </div>
-
-                  <!-- Top-Right Floating Badge: 4.6x Avg ROAS -->
-                  <div class="absolute top-3 right-3 glass-card px-3 py-1.5 rounded-xl border border-amber-500/40 shadow-xl flex items-center space-x-1.5 bg-[#0b0f19]/90 backdrop-blur-md">
-                    <svg class="w-3.5 h-3.5 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17" /><polyline points="16 7 22 7 22 13" /></svg>
-                    <span class="text-xs font-bold text-amber-400">4.6x Avg ROAS</span>
-                  </div>
-
-                  <!-- Bottom Profile Details Overlay -->
-                  <div class="absolute bottom-3 left-3 right-3 glass-card p-3.5 rounded-xl border border-slate-700/80 bg-[#0b0f19]/90 backdrop-blur-lg space-y-1">
-                    <div class="flex items-center justify-between">
-                      <h4 class="text-sm font-bold text-white flex items-center gap-1.5">
-                        Mostafizur Rahman
-                        <span class="text-[10px] text-amber-400 font-semibold px-1.5 py-0.5 rounded bg-amber-500/10 border border-amber-500/20">Lead Consultant</span>
-                      </h4>
-                      <div class="flex items-center text-amber-400 text-xs">
-                        <span>★★★★★</span>
-                      </div>
-                    </div>
-                    <p class="text-[11px] text-slate-300">Dedicated Fleet Account Strategist • $500K+ Ad Spend Managed</p>
-                  </div>
-
-                </div>
-
-              </div>
-
-            </div>
-          </div>
-
-          <!-- Right Column: Personal Mission & Fleet Value Proposition -->
-          <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-            
-            <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-xs font-semibold uppercase tracking-wider">
-              <svg class="w-3.5 h-3.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><polyline points="16 11 18 13 22 9" /></svg>
-              <span>Meet Your Dedicated Consultant</span>
-            </div>
-
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
-              Why Fleet Operators Choose Mostafizur Over Bloated Agencies
-            </h2>
-
-            <p class="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-              Most digital marketing agencies use slick salespeople to sign you up, then hand your account to an entry-level intern managing 30 other clients. They don't know the difference between dead-mileage, dispatch radiuses, and lucrative airport return runs.
-            </p>
-
-            <div class="space-y-4 pt-2">
-              <div class="flex items-start space-x-3.5 text-left">
-                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm mt-0.5">
-                  <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-white">Direct 1-on-1 Architect & Strategist</h4>
-                  <p class="text-xs sm:text-sm text-slate-400 mt-0.5">You talk directly to me. I design every keyword cluster, build your negative lists, and monitor bid anomalies personally.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5 text-left">
-                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm mt-0.5">
-                  <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-white">2,500+ Ready-to-Deploy Taxi Negative Keywords</h4>
-                  <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Instant protection against job seekers ("taxi driver jobs"), bus schedules, competitor brand hijackers, and out-of-town searches.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5 text-left">
-                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm mt-0.5">
-                  <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-white">High-Margin Airport & Corporate Transfer Focus</h4>
-                  <p class="text-xs sm:text-sm text-slate-400 mt-0.5">We don't waste your budget on unprofitable $8 short hops. We optimize for £60 to £150+ pre-booked airport runs and executive transport.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5 text-left">
-                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm mt-0.5">
-                  <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                </div>
-                <div>
-                  <h4 class="text-sm sm:text-base font-bold text-white">Direct WhatsApp Dispatch Communication</h4>
-                  <p class="text-xs sm:text-sm text-slate-400 mt-0.5">Fleets move fast. You get direct WhatsApp access for real-time campaign adjustments during weather events, train strikes, and fleet surge times.</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Action buttons -->
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-              <a href="#audit-form" class="btn-emerald-primary w-full sm:w-auto bg-[#00c982] hover:bg-[#00d084] text-white font-bold text-sm px-7 py-3.5 rounded-lg flex items-center justify-center space-x-2 shadow-[0_0_25px_rgba(0,201,130,0.55)] transition-all">
-                <span>Claim Free 48-Hour Fleet Audit</span>
-                <svg class="w-4 h-4 stroke-[2.5]" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-              </a>
-              <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi%20fleet%20operator.%20Let's%20talk." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3.5 rounded-lg bg-slate-900/90 hover:bg-slate-800 text-white border border-slate-700 font-semibold text-xs sm:text-sm flex items-center justify-center space-x-2 transition-all">
-                <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-                <span>Chat Directly on WhatsApp</span>
-              </a>
-            </div>
-
-          </div>
-
+    <section class="section paper" id="traps">
+      <div class="wrap">
+        <div class="head"><p class="eye">Budget leaks</p><h2>Six ways taxi ads lose money</h2><p class="lead">If your ads spend every day but dispatch stays quiet, the cause is usually on this list.</p></div>
+        <div class="checks">
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M17 8l5 5m0-5-5 5"/><circle cx="9" cy="7" r="4"/></g></svg></span><div><h3>Driver-job searches</h3><p>"Taxi driver jobs" and "private hire licence" trigger your ads, and you pay for someone who wants work, not a ride.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></g></svg></span><div><h3>Callers you can't reach</h3><p>Google can show local ads to people who are only interested in your area. Dispatch then turns the ride down.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></g></svg></span><div><h3>Too many short hops</h3><p>Broad "taxi near me" bids fill the day with small fares while airport runs go to someone else.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></g></svg></span><div><h3>Repeat and rival clicks</h3><p>The same devices click again and again, and the budget is gone before the evening rush.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></g></svg></span><div><h3>Slow mobile pages</h3><p>Someone standing at a station won't wait for a slow page or fill in ten fields. They call the next firm.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/></g></svg></span><div><h3>One campaign for everything</h3><p>Urgent rides, airport bookings and business accounts need different bids, ads and hours.</p></div></div>
         </div>
-
       </div>
     </section>
 
-    <!-- 6. SECTION: INTERACTIVE TAXI PPC ROI SIMULATOR -->
-    <section id="calculator" class="py-20 md:py-28 relative border-t border-[#1f293d]/60">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 border border-blue-500/20 text-xs font-semibold uppercase tracking-wider">
-            Interactive Forecast
-          </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-            Taxi Fleet ROI & Dispatch Simulator
-          </h2>
-          <p class="text-base sm:text-lg text-slate-300">
-            See how much revenue and how many qualified rides your fleet can generate when your Google Ads budget is allocated to high-intent airport and private hire bookings.
-          </p>
+    <section class="section" id="system">
+      <div class="wrap">
+        <div class="head"><p class="eye">Campaigns</p><h2>Three kinds of passenger, three campaigns</h2><p class="lead">Each one gets its own budget, so a busy Friday night never eats the money meant for airport bookings.</p></div>
+        <div class="cards three">
+          <article class="card">
+            <h3>Ride now</h3>
+            <div class="frame"><div class="pic p-search"><p class="bar1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg>taxi near me</p><div class="result"><small>Sponsored</small><b>Taxi in minutes</b><i></i><span class="cta">Call dispatch</span></div></div><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></g></svg></span></div>
+            <p>Someone needs a car now and wants to speak to a person.</p>
+            <ul><li>Mobile ads with a call button</li><li>Only people inside your service area</li><li>Runs when drivers are on shift</li></ul>
+          </article>
+          <article class="card">
+            <h3>Airport transfers</h3>
+            <div class="frame"><div class="pic p-search"><p class="bar1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg>taxi to airport fixed price</p><div class="result"><small>Sponsored</small><b>Fixed airport fares</b><i></i><span class="cta">Book a transfer</span></div></div><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></g></svg></span></div>
+            <p>Higher-value trips, often booked days ahead.</p>
+            <ul><li>Ads for each airport and route</li><li>Reaches travellers before they fly in</li><li>Short booking page with a clear fare</li></ul>
+          </article>
+          <article class="card">
+            <h3>Business accounts</h3>
+            <div class="frame"><div class="pic p-search"><p class="bar1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg>corporate car service</p><div class="result"><small>Sponsored</small><b>Company accounts</b><i></i><span class="cta">Open an account</span></div></div><span class="dot"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 12h.01M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2m14 7a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></g></svg></span></div>
+            <p>Hotels, offices and event planners who book again and again.</p>
+            <ul><li>Business searches, not single rides</li><li>Shown mainly in office hours</li><li>Judged on accounts opened</li></ul>
+          </article>
         </div>
-
-        <div class="max-w-4xl mx-auto glass-card p-6 sm:p-10 rounded-3xl border border-slate-800 space-y-8 shadow-2xl">
-          
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            
-            <!-- Controls Column -->
-            <div class="space-y-6">
-              
-              <!-- Slider 1: Monthly Ad Budget -->
-              <div class="space-y-2">
-                <div class="flex justify-between items-center text-sm">
-                  <label for="taxiAdSpend" class="font-bold text-white">Monthly Google Ads Budget:</label>
-                  <span id="taxiAdSpendDisplay" class="font-mono text-lg font-extrabold text-amber-400">$1,500</span>
-                </div>
-                <input 
-                  type="range" 
-                  id="taxiAdSpend" 
-                  min="500" 
-                  max="8000" 
-                  step="250" 
-                  value="1500" 
-                  class="w-full cursor-pointer"
-                >
-                <div class="flex justify-between text-[11px] text-slate-500">
-                  <span>$500/mo</span>
-                  <span>$4,000/mo</span>
-                  <span>$8,000+/mo</span>
-                </div>
-              </div>
-
-              <!-- Slider 2: Average Fare Value -->
-              <div class="space-y-2">
-                <div class="flex justify-between items-center text-sm">
-                  <label for="taxiAvgFare" class="font-bold text-white">Average Fare Value (Airport/Local Mix):</label>
-                  <span id="taxiAvgFareDisplay" class="font-mono text-lg font-extrabold text-emerald-400">$65</span>
-                </div>
-                <input 
-                  type="range" 
-                  id="taxiAvgFare" 
-                  min="20" 
-                  max="150" 
-                  step="5" 
-                  value="65" 
-                  class="w-full cursor-pointer"
-                >
-                <div class="flex justify-between text-[11px] text-slate-500">
-                  <span>$20 (Short local)</span>
-                  <span>$65 (Airport mix)</span>
-                  <span>$150 (Chauffeur)</span>
-                </div>
-              </div>
-
-              <!-- Selector: Fleet Service Type -->
-              <div class="space-y-2">
-                <label for="taxiFleetType" class="text-sm font-bold text-white">Primary Fleet Focus:</label>
-                <select id="taxiFleetType" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white font-medium text-sm focus:border-amber-500 focus:outline-none">
-                  <option value="airport">Airport & Long-Distance Transfers (High Margin)</option>
-                  <option value="hybrid" selected>Hybrid: 24/7 Local Dispatch + Airport Runs</option>
-                  <option value="executive">Executive Chauffeur & Corporate Accounts</option>
-                </select>
-              </div>
-
-            </div>
-
-            <!-- Projection Display Column -->
-            <div class="rounded-2xl bg-[#0b0f19] p-6 border border-slate-800 space-y-5 flex flex-col justify-between">
-              
-              <div class="space-y-4">
-                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                  <span class="text-xs text-slate-400 font-medium">Estimated Monthly Dispatch Calls:</span>
-                  <span id="projCalls" class="text-2xl font-extrabold text-white">188 calls</span>
-                </div>
-
-                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                  <span class="text-xs text-slate-400 font-medium">Estimated Booked Rides (75% Close):</span>
-                  <span id="projRides" class="text-2xl font-extrabold text-amber-400">141 rides</span>
-                </div>
-
-                <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-                  <span class="text-xs text-slate-400 font-medium">Wasted Spend Recovered (Negatives):</span>
-                  <span id="projSavings" class="text-lg font-extrabold text-emerald-400">+$525/mo</span>
-                </div>
-
-                <div class="pt-2">
-                  <span class="text-xs text-slate-400 uppercase tracking-wider block font-bold">Projected Monthly Fleet Revenue:</span>
-                  <span id="projRevenue" class="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-amber-300 to-amber-400">
-                    $9,165
-                  </span>
-                  <span id="projRoas" class="text-xs font-semibold text-emerald-400 block mt-1">
-                    Estimated 6.1x Return on Ad Spend
-                  </span>
-                </div>
-              </div>
-
-              <a href="#audit-form" class="btn-emerald-primary text-center py-3.5 rounded-xl font-bold text-sm block shadow-lg">
-                <span>Unlock These Projections For Your Fleet ➔</span>
-              </a>
-
-            </div>
-
-          </div>
-
+        <div class="always">
+          <h3>Running behind all three</h3>
+          <ul>
+            <li><b>Negative keywords</b>Job, bus, train and rideshare-support searches are blocked before launch, then checked against real search terms.</li>
+            <li><b>Call tracking</b>Longer calls are counted as leads, so Google learns from likely bookings, not wrong numbers.</li>
+            <li><b>Bids by hour</b>Spend goes up when you have cars free and down when dispatch is full.</li>
+          </ul>
         </div>
-
       </div>
     </section>
 
-    <!-- 7. SECTION: WHAT HAPPENS ON YOUR FREE 48-HOUR AUDIT -->
-    <section id="audit" class="py-20 md:py-28 relative border-t border-[#1f293d]/60 bg-[#070a12]/50">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
-          <div class="lg:col-span-6 space-y-6">
-            <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20 text-xs font-semibold uppercase tracking-wider">
-              Zero Obligation • 100% Value
-            </div>
-            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-              What Happens During Your Free 48-Hour Taxi Account Audit?
-            </h2>
-            <p class="text-base sm:text-lg text-slate-300">
-              I don't send you an automated software export. I personally review your Google Ads search term reports, location settings, and dispatch tracking to identify exactly where your budget is being wasted.
-            </p>
-
-            <div class="space-y-4 pt-2">
-              <div class="flex items-start space-x-3.5">
-                <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm">
-                  1
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-white">Search Term Wasted Spend Autopsy</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">We calculate the exact dollar amount lost to job seekers, bus timetable searches, and non-commercial queries over the past 90 days.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5">
-                <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm">
-                  2
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-white">Competitor Click & Geo-Bleed Check</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">We audit whether rival operators are exhausting your daily budget and verify if out-of-radius impressions are draining ad spend.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5">
-                <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm">
-                  3
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-white">Airport & Long-Distance Opportunity Map</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">We identify high-intent airport routes, hotel hubs, and executive keywords your competitors are overlooking in your market.</p>
-                </div>
-              </div>
-
-              <div class="flex items-start space-x-3.5">
-                <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 flex items-center justify-center flex-shrink-0 font-bold text-sm">
-                  4
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-white">Custom 30-Day Fleet Scaling Roadmap</h4>
-                  <p class="text-xs text-slate-400 mt-0.5">You receive a clear, actionable plan to lower CPA and increase daily bookings. If we aren't a mutual fit, you keep the entire audit and negative keyword list for free.</p>
-                </div>
-              </div>
-            </div>
-
+    <section class="section cream" id="calculator">
+      <div class="wrap calc">
+        <div>
+          <p class="eye">Calculator</p>
+          <h2>What can you afford to pay for a call?</h2>
+          <p class="lead">These are example numbers. Move the sliders to match your fleet and you'll see your break-even cost per call.</p>
+          <div class="sliders">
+            <p><label for="calcFare">Average fare</label><output id="calcFareOut" for="calcFare">$65</output><input type="range" id="calcFare" min="15" max="200" step="5" value="65"></p>
+            <p><label for="calcBooked">Rides booked from every 10 calls</label><output id="calcBookedOut" for="calcBooked">6</output><input type="range" id="calcBooked" min="1" max="10" step="1" value="6"></p>
+            <p><label for="calcMargin">Share of the fare you keep after driver and fuel</label><output id="calcMarginOut" for="calcMargin">30%</output><input type="range" id="calcMargin" min="5" max="80" step="5" value="30"></p>
           </div>
-
-          <!-- Right Column: Audit Guarantee Box -->
-          <div class="lg:col-span-6">
-            <div class="glass-card p-8 sm:p-10 rounded-3xl border border-amber-500/30 relative space-y-6">
-              <div class="flex items-center space-x-3.5">
-                <div class="relative w-14 h-14 rounded-2xl overflow-hidden border-2 border-amber-500/50 shadow-md flex-shrink-0 bg-[#0b0f19]">
-                  <img src="/images/mostafizur-rahman.webp?v=2" width="760" height="799" loading="lazy" alt="Mostafizur Rahman" class="w-full h-full object-cover object-top">
-                </div>
-                <div>
-                  <h3 class="text-xl font-bold text-white flex items-center gap-1.5">
-                    The "Zero Sales Pitch" Guarantee
-                    <svg class="w-5 h-5 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
-                  </h3>
-                  <p class="text-xs text-amber-400 font-medium">Personally audited by Mostafizur Rahman • Google Ads Partner</p>
-                </div>
-              </div>
-
-              <p class="text-sm text-slate-300 leading-relaxed">
-                As a fleet owner, you don't have time for smooth-talking salesmen selling generic agency retainers. On our review call:
-              </p>
-
-              <ul class="space-y-3 text-xs text-slate-300">
-                <li class="flex items-center space-x-2.5">
-                  <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                  <span>No high-pressure sales tactics or lock-in contracts.</span>
-                </li>
-                <li class="flex items-center space-x-2.5">
-                  <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                  <span>You retain 100% ownership and administrative access to your Google Ads account.</span>
-                </li>
-                <li class="flex items-center space-x-2.5">
-                  <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                  <span>I show you the exact negative keyword lists and bid adjustments required.</span>
-                </li>
-                <li class="flex items-center space-x-2.5">
-                  <svg class="w-4 h-4 text-emerald-400 flex-shrink-0" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>
-                  <span>Delivered in 48 hours directly to your WhatsApp or email.</span>
-                </li>
-              </ul>
-
-              <div class="pt-4 border-t border-slate-800">
-                <a href="#audit-form" class="btn-emerald-primary w-full py-4 text-center rounded-xl font-bold text-sm block shadow-lg">
-                  <span>Request Your 48-Hour Fleet Audit ➔</span>
-                </a>
-              </div>
-            </div>
-          </div>
-
         </div>
-
+        <div class="answer" aria-live="polite">
+          <p>You break even at</p>
+          <p class="big"><b id="calcResult">$11.70</b> per call</p>
+          <p id="calcCompare">The Montreal fleet paid $4.92 per call. At that price you would keep about $6.78 from each call.</p>
+          <a class="btn" href="#audit-form">Get a free fleet audit</a>
+          <small>This uses only your numbers and is not a forecast. Repeat passengers are not included.</small>
+        </div>
       </div>
     </section>
 
-    <!-- 8. SECTION: FAQ ACCORDION -->
-    <section id="faq" class="py-20 md:py-28 relative border-t border-[#1f293d]/60">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-slate-800 text-slate-300 border border-slate-700 text-xs font-semibold uppercase tracking-wider">
-            Common Questions
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white">
-            Frequently Asked Questions by Fleet Owners
-          </h2>
-          <p class="text-base text-slate-300">
-            Clear answers on how we protect your budget and scale your taxi booking volume.
-          </p>
+    <section class="section paper" id="reviews">
+      <div class="wrap">
+        <div class="head"><p class="eye">Client reviews</p><h2>What Google Ads clients say</h2></div>
+        <div class="reviews">
+          <figure class="review big"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>My guy did an awesome job. he got our client <mark>like 50 calls</mark> just with his expertise. He is my go to guy for all my projects coming up.</blockquote><p class="also"><span>Another review from the same client:</span> Mostafizur is <mark>exceptionally skilled</mark> when it comes to running ads particularly Google Call Ads.&nbsp;…</p><figcaption><img src="/images/flags/us.svg" width="56" height="56" loading="lazy" alt=""><span><b>United States</b>Google Ads client</span></figcaption></figure>
+          <figure class="review warm"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>Very good experience! <mark>Will seek him again!</mark></blockquote><figcaption><img src="/images/flags/us.svg" width="56" height="56" loading="lazy" alt=""><span><b>United States</b>Google Ads client</span></figcaption></figure>
         </div>
+        <p class="fine">Real client reviews in their own words, from Google Ads projects in any industry. Names are kept private, highlights are mine, and longer reviews are shortened with "…".</p>
+      </div>
+    </section>
 
-        <div class="space-y-4">
-          
-          <!-- Q1 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>How do you prevent competitors from clicking our Google Ads?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+    <section class="section" id="about-consultant">
+      <div class="wrap about">
+        <div class="collage">
+          <div class="video" id="videoContainer">
+            <button type="button" id="playVideo" aria-label="Play video: meet Mostafizur Rahman">
+              <img src="/images/youtube-video-thumb.webp" width="1280" height="720" alt="">
+              <span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg></span>
             </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              We employ a three-tier defense: First, automated IP exclusion software detects repeated rapid clicks from the same device, IP address, or local competitor location and immediately bans them from seeing your ads. Second, we use tightly constrained presence geofencing rather than broad areas. Third, Google automatically credits back invalid clicks when our tracking flags malicious activity.
-            </div>
           </div>
-
-          <!-- Q2 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>Can local taxi and private hire fleets compete against Uber, Lyft, and Bolt?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              Yes, absolutely. Local fleets have major advantages that riders actively seek out: guaranteed arrival times, zero surge pricing during rain/events, local telephone dispatch where customers can talk to a human, child seat availability, and pre-scheduled airport transfers. We highlight these specific pain points in your ad copy to capture passengers who are frustrated with rideshare app cancellations.
-            </div>
-          </div>
-
-          <!-- Q3 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>What is the minimum recommended monthly ad budget?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              For a small local fleet (3–8 cars) targeting a specific town or airport route, we recommend starting with at least $800 to $1,500/month (£600–£1,200/mo) in ad spend. For regional fleets (15–50+ vehicles) covering multiple terminals and city centers, budgets typically range from $2,500 to $6,000+/month. Every dollar is tracked directly against booked call volume.
-            </div>
-          </div>
-
-          <!-- Q4 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>Should we use Call-Only Ads or send traffic to a booking website?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              We use both, separated by customer intent. For urgent local rides ("taxi near me"), we utilize Call-Only ads and mobile search ads with click-to-call assets so dispatch phones ring immediately. For airport transfers, corporate accounts, and advance bookings, we direct passengers to a high-speed mobile landing page with a streamlined quote form and flight tracking options.
-            </div>
-          </div>
-
-          <!-- Q5 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>How fast will our dispatch start receiving calls?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              Unlike SEO which takes months, Google Ads goes live within 24 to 48 hours of campaign launch. Once approved, your ads immediately appear at the very top of Google when passengers in your service area search for a taxi or airport ride.
-            </div>
-          </div>
-
-          <!-- Q6 -->
-          <div class="glass-card rounded-2xl border border-slate-800 overflow-hidden">
-            <button type="button" class="faq-toggle w-full px-6 py-4 text-left flex items-center justify-between text-base font-bold text-white hover:text-amber-400 transition-colors">
-              <span>Who owns the Google Ads account?</span>
-              <svg class="w-5 h-5 text-slate-400 transition-transform duration-200" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-            </button>
-            <div class="faq-content hidden px-6 pb-5 text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 pt-3">
-              You own 100% of the Google Ads account, data, and negative keyword lists. I manage it transparently under your business name. If you ever decide to pause or stop, you retain full ownership of everything built. No hostage accounts, ever.
-            </div>
-          </div>
-
         </div>
-
+        <div>
+          <p class="eye">Who runs your ads</p>
+          <h2>You talk to me, not an account manager</h2>
+          <p class="lead">I'm Mostafizur Rahman. I plan, build and manage every campaign myself. When there's a storm, a train strike or a big event, message me on WhatsApp and I'll adjust your ads.</p>
+          <p class="years"><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></g></svg></span><b>5+ years running Google Ads for local and service businesses</b></p>
+          <a class="btn dark" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a>
+        </div>
       </div>
     </section>
 
-    <!-- 9. SECTION: AUDIT REQUEST FORM & CONTACT HUB -->
-    <section id="audit-form" class="py-20 md:py-28 relative border-t border-[#1f293d]/60 bg-[#070a12]/80">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold uppercase tracking-wider">
-            Take Action Today
-          </div>
-          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
-            Request Your Free 48-Hour Taxi PPC Audit
-          </h2>
-          <p class="text-base sm:text-lg text-slate-300">
-            Tell me a bit about your fleet and operating region. I'll personally analyze your market and deliver an exact breakdown of wasted ad spend and high-margin airport growth routes.
-          </p>
+    <section class="section cream" id="audit">
+      <div class="wrap audit">
+        <img class="side" src="/images/taxi/taxi-owner.webp" width="900" height="1000" loading="lazy" alt="Smiling man leaning on the open door of his yellow taxi">
+        <div><p class="eye">Free audit</p><h2>See where your money goes, within 48 hours</h2><p class="lead">I review your account myself. The findings and the negative keyword list are yours to keep, whether or not you hire me.</p>
+          <div class="checks one">
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m21 21l-4.34-4.34"/><circle cx="11" cy="11" r="8"/></g></svg></span><div><h3>Wasted searches</h3><p>What you spent in the last 90 days on job seekers, bus timetables and other searches that never become rides.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 5-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></g></svg></span><div><h3>Location and click check</h3><p>Whether ads show outside your service area, and whether repeat clicks are draining the budget.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></g></svg></span><div><h3>Airport opportunities</h3><p>Routes, hotels and airport searches in your market that you are not showing up for.</p></div></div>
+          <div><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></svg></span><div><h3>A 30-day plan</h3><p>What to fix first, in order, to bring down cost per call and win more bookings.</p></div></div>
         </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          
-          <!-- Left Column: Direct WhatsApp & Credentials -->
-          <div class="lg:col-span-5 space-y-6">
-            
-            <div class="glass-card p-6 rounded-2xl border border-amber-500/30 space-y-4">
-              <div class="flex items-center space-x-3.5">
-                <div class="relative w-14 h-14 rounded-2xl overflow-hidden border-2 border-amber-500/60 flex-shrink-0 bg-[#0b0f19] shadow-lg">
-                  <img src="/images/mostafizur-rahman.webp?v=2" width="760" height="799" loading="lazy" alt="Mostafizur Rahman" class="w-full h-full object-cover object-top">
-                  <span class="absolute bottom-1 right-1 w-3 h-3 rounded-full bg-emerald-400 border-2 border-[#0b0f19]"></span>
-                </div>
-                <div>
-                  <h4 class="text-base font-bold text-white flex items-center gap-1.5">
-                    Mostafizur Rahman
-                    <span class="text-[10px] font-bold text-blue-400 px-1.5 py-0.5 rounded bg-blue-500/10 border border-blue-500/20">Partner</span>
-                  </h4>
-                  <p class="text-xs text-amber-400 font-semibold">Senior Taxi PPC Growth Consultant</p>
-                </div>
-              </div>
-              <p class="text-xs text-slate-300 leading-relaxed">
-                Prefer talking directly? Message me on WhatsApp with your website and dispatch area, and I'll send you an initial analysis within a few hours.
-              </p>
-              
-              <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi/chauffeur%20fleet%20operator.%20I'd%20like%20to%20get%20a%20free%20audit%20for%20my%20company." target="_blank" rel="noopener noreferrer" class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm flex items-center justify-center space-x-2 shadow-lg shadow-emerald-500/25 transition-all">
-                <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-                <span>Chat on WhatsApp Directly</span>
-              </a>
-            </div>
-
-            <!-- Fast Contact Channels -->
-            <div class="glass-card p-6 rounded-2xl border border-slate-800 space-y-3.5 text-xs text-slate-300">
-              <div class="font-bold text-white text-sm mb-1">Direct Channels:</div>
-              <div class="flex items-center space-x-3">
-                <svg class="w-4 h-4 text-blue-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
-                <a href="mailto:ppcmostafiz@gmail.com" class="hover:text-blue-400 font-mono">ppcmostafiz@gmail.com</a>
-              </div>
-              <div class="flex items-center space-x-3">
-                <svg class="w-4 h-4 text-emerald-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg>
-                <span>Coverage: UK, US, Canada, Australia, Europe & Gulf</span>
-              </div>
-              <div class="flex items-center space-x-3">
-                <svg class="w-4 h-4 text-amber-400" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
-                <span>Response Time: Under 4 Hours</span>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Right Column: Tailored Taxi Audit Form -->
-          <div class="lg:col-span-7">
-            <div class="glass-card p-8 sm:p-10 rounded-3xl border border-amber-500/30 shadow-2xl">
-              
-              <form id="taxiAuditForm" class="space-y-4">
-                <input type="text" name="_honey" class="hidden" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-                
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <label for="fleetName" class="block text-xs font-semibold text-slate-300 mb-1.5">Fleet / Company Name *</label>
-                    <input 
-                      type="text" 
-                      id="fleetName" 
-                      required 
-                      placeholder="e.g. Metro Airport Cabs" 
-                      class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                    >
-                  </div>
-                  <div>
-                    <label for="contactPerson" class="block text-xs font-semibold text-slate-300 mb-1.5">Your Name & Role *</label>
-                    <input 
-                      type="text" 
-                      id="contactPerson" 
-                      required 
-                      placeholder="e.g. John Smith (Owner / Director)" 
-                      class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                    >
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <label for="contactEmail" class="block text-xs font-semibold text-slate-300 mb-1.5">Business Email *</label>
-                    <input 
-                      type="email" 
-                      id="contactEmail" 
-                      required 
-                      placeholder="john@metrocabs.com" 
-                      class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                    >
-                  </div>
-                  <div>
-                    <label for="contactPhone" class="block text-xs font-semibold text-slate-300 mb-1.5">Phone / WhatsApp *</label>
-                    <input 
-                      type="tel" 
-                      id="contactPhone" 
-                      required 
-                      placeholder="+44 7700 900000 / +1..." 
-                      class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                    >
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                  <div>
-                    <label for="fleetSize" class="block text-xs font-semibold text-slate-300 mb-1.5">Fleet Size</label>
-                    <select id="fleetSize" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
-                      <option value="1-5">1 – 5 Vehicles (Small Fleet)</option>
-                      <option value="6-15" selected>6 – 15 Vehicles (Mid-sized)</option>
-                      <option value="16-30">16 – 30 Vehicles</option>
-                      <option value="31-50">31 – 50 Vehicles</option>
-                      <option value="50+">50+ Vehicles (Large Operation)</option>
-                    </select>
-                  </div>
-                  <div>
-                    <label for="adBudget" class="block text-xs font-semibold text-slate-300 mb-1.5">Monthly Ad Budget</label>
-                    <select id="adBudget" class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white text-sm focus:border-amber-500 focus:outline-none">
-                      <option value="new">Haven't started yet ($500 - $1K plan)</option>
-                      <option value="1k-2.5k" selected>$1,000 – $2,500 / month</option>
-                      <option value="2.5k-5k">$2,500 – $5,000 / month</option>
-                      <option value="5k+">$5,000+ / month</option>
-                    </select>
-                  </div>
-                </div>
-
-                <div>
-                  <label for="serviceArea" class="block text-xs font-semibold text-slate-300 mb-1.5">Primary City / Dispatch Region / Airports Served *</label>
-                  <input 
-                    type="text" 
-                    id="serviceArea" 
-                    required 
-                    placeholder="e.g. Manchester & Heathrow/Manchester Airport Transfers" 
-                    class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                  >
-                </div>
-
-                <div>
-                  <label for="fleetChallenge" class="block text-xs font-semibold text-slate-300 mb-1.5">Biggest Frustration / Current Goal</label>
-                  <textarea 
-                    id="fleetChallenge" 
-                    rows="3" 
-                    placeholder="e.g. Paying too much for low-fare calls, rival fleets clicking our ads, need more airport runs..."
-                    class="w-full px-4 py-3 rounded-xl bg-slate-900 border border-slate-700 text-white placeholder-slate-500 text-sm focus:border-amber-500 focus:outline-none"
-                  ></textarea>
-                </div>
-
-                <div>
-                  <button 
-                    type="submit" 
-                    id="submitTaxiAuditBtn" 
-                    class="btn-emerald-primary w-full bg-[#00c982] hover:bg-[#00d084] text-white font-bold text-base py-4 px-6 rounded-lg flex items-center justify-center space-x-2 shadow-[0_0_25px_rgba(0,201,130,0.55)] transition-all active:scale-95"
-                  >
-                    <span>Claim Your Free 48-Hour Fleet Audit</span>
-                    <svg class="w-5 h-5 stroke-[2.5]" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>
-                  </button>
-                  <p class="text-center text-[11px] text-slate-500 mt-2.5">
-                    🔒 Strictly confidential. 100% private. No spam, no relentless agency sales reps.
-                  </p>
-                </div>
-
-              </form>
-
-            </div>
-          </div>
-
         </div>
-
       </div>
     </section>
 
+    <section class="contact" id="audit-form">
+      <div class="wrap">
+        <div>
+          <p class="eye">Contact</p>
+          <h2>Get your free 48&#8209;hour fleet audit</h2>
+          <ol class="next">
+            <li><b>Send this form</b>It takes about a minute.</li>
+            <li><b>I message you</b>We agree on read-only access to your ads. Not advertising yet? I'll review your market instead.</li>
+            <li><b>You get the audit</b>It arrives within 48 hours of access, by WhatsApp or email. There's no charge and no obligation.</li>
+          </ol>
+          <ul class="direct">
+            <li><span class="round"><svg class="ico" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222c0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222c0-59.3-25.2-115-67.1-157m-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4l-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2c0-101.7 82.8-184.5 184.6-184.5c49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6m101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18c-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66c-5.7-9.8 5.7-9.1 16.3-30.3c1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5c-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8c35.2 15.2 49 16.5 66.6 13.9c10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6"/></svg></span><a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
+            <li><span class="round"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect width="20" height="16" x="2" y="4" rx="2"/></g></svg></span><a href="mailto:ppcmostafiz@gmail.com">ppcmostafiz@gmail.com</a></li>
+          </ul>
+          <p class="assure">I work with fleets in the US, UK, Canada, Australia, Europe and the Gulf.</p>
+        </div>
+        <form id="taxiAuditForm">
+          <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div><label for="fleetName">Company name</label><input type="text" id="fleetName" required autocomplete="organization"></div>
+          <div><label for="contactPerson">Your name</label><input type="text" id="contactPerson" required autocomplete="name"></div>
+          <div><label for="contactEmail">Business email</label><input type="email" id="contactEmail" required autocomplete="email"></div>
+          <div><label for="contactPhone">Phone or WhatsApp</label><input type="tel" id="contactPhone" required autocomplete="tel" placeholder="With country code"></div>
+          <div class="full"><label for="serviceArea">City and airports you serve</label><input type="text" id="serviceArea" required placeholder="e.g. Boston and Logan Airport"></div>
+          <div><label for="fleetSize">Fleet size</label>
+            <select id="fleetSize" required>
+              <option value="">Choose a size</option>
+              <option value="1-5">1 to 5 vehicles</option>
+              <option value="6-15">6 to 15 vehicles</option>
+              <option value="16-30">16 to 30 vehicles</option>
+              <option value="31-50">31 to 50 vehicles</option>
+              <option value="50+">More than 50 vehicles</option>
+            </select></div>
+          <div><label for="adBudget">Monthly ad budget</label>
+            <select id="adBudget" required>
+              <option value="">Choose a range</option>
+              <option value="new">Not advertising yet</option>
+              <option value="under-1k">Under $1,000</option>
+              <option value="1k-2.5k">$1,000 to $2,500</option>
+              <option value="2.5k-5k">$2,500 to $5,000</option>
+              <option value="5k+">More than $5,000</option>
+            </select></div>
+          <div class="full"><label for="fleetChallenge">What would you like to improve? (optional)</label><textarea id="fleetChallenge" rows="3" placeholder="e.g. more airport runs, fewer calls from outside our area"></textarea></div>
+          <div class="full"><button class="btn" type="submit" id="submitTaxiAuditBtn"><span>Get my free fleet audit</span></button><small>Your details stay confidential. No spam.</small></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section after-form" id="faq">
+      <div class="wrap faq">
+        <div><p class="eye">FAQ</p><h2>Questions fleet owners ask</h2></div>
+        <div>
+          <details open><summary>How much should a taxi company spend on Google Ads?</summary><p>For a small fleet covering one town or airport route, I suggest starting with $800 to $1,500 a month in ad spend. Regional fleets covering several cities or terminals usually need $2,500 to $6,000 or more.</p></details>
+          <details><summary>Can a local fleet compete with Uber, Lyft and Bolt?</summary><p>Yes, by advertising what they don't always offer: a person who answers the phone, a fare agreed in advance, child seats and airport pick-ups booked ahead. Your ads should say exactly that.</p></details>
+          <details><summary>Should my ads go to phone calls or a booking page?</summary><p>Both, split by need. People who want a ride now should be able to call straight from the ad. Airport and business bookings work better with a fast page, a clear fare and a short form.</p></details>
+          <details><summary>What happens when call-only ads end?</summary><p>Google removed the option to create new call-only ads in February 2026, and existing ones stop showing in February 2027. The replacement is a responsive search ad with a call asset. It's best to switch early, so the new ads can gather data while the old ones still run.</p></details>
+          <details><summary>Can you stop competitors clicking my ads?</summary><p>No one can block every bad click. Google filters many invalid clicks and doesn't charge for the ones it detects. I add to that with tight locations, exclusions for repeat IP addresses and regular checks for unusual patterns.</p></details>
+          <details><summary>How soon will dispatch get calls?</summary><p>Ads can start showing soon after Google approves them, often within a day or two of launch. The first weeks are spent cutting poor searches and lowering your cost per call. Results depend on your area, fares and budget.</p></details>
+          <details><summary>Who owns the Google Ads account?</summary><p>You do. The account, its data and the negative keyword lists are in your company's name, and I work through manager access. If you stop, everything stays with you.</p></details>
+          <details><summary>Is there a long-term contract?</summary><p>No. We work month to month.</p></details>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Minimal Dark Footer -->
-  <footer class="border-t border-[#1f293d] py-12 bg-[#070a12] text-slate-400 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-      
-      <div class="flex flex-col md:flex-row items-center justify-between gap-6">
-        
-        <div class="flex items-center space-x-3">
-          <div>
-            <img src="/images/logo/logo-color-on-dark.svg" width="199" height="40" alt="PPC Mostafiz" class="h-10 w-auto mb-2" loading="lazy">
-            <span class="text-[11px] text-amber-400">Specialized Google Ads for Taxi & Chauffeur Fleets</span>
-          </div>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-center gap-4 text-xs">
-          <a href="/" class="hover:text-white transition-colors">Home</a>
-          <span class="text-slate-700">•</span>
-          <a href="#traps" class="hover:text-white transition-colors">5 Traps</a>
-          <span class="text-slate-700">•</span>
-          <a href="#system" class="hover:text-white transition-colors">4-Pillar Blueprint</a>
-          <span class="text-slate-700">•</span>
-          <a href="#case-studies" class="hover:text-white transition-colors">Case Studies</a>
-          <span class="text-slate-700">•</span>
-          <a href="#calculator" class="hover:text-white transition-colors">ROI Calculator</a>
-          <span class="text-slate-700">•</span>
-          <a href="#audit-form" class="hover:text-amber-400 transition-colors">Claim Free Audit</a>
-        </div>
-
-        <div class="flex items-center space-x-3">
-          <a href="https://www.youtube.com/@ppcmostafiz" target="_blank" rel="noopener noreferrer" aria-label="YouTube Channel" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-red-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/ppcmostafiz/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-blue-600 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
-            <svg class="w-3.5 h-3.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect width="4" height="12" x="2" y="9" /><circle cx="4" cy="4" r="2" /></svg>
-          </a>
-          <a href="https://web.facebook.com/ppcmostafizur/" target="_blank" rel="noopener noreferrer" aria-label="Facebook Page" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-blue-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
-            <svg class="w-3.5 h-3.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg>
-          </a>
-          <a href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Contact" class="w-8 h-8 rounded-lg bg-slate-800 hover:bg-emerald-500 text-slate-300 hover:text-white flex items-center justify-center transition-colors">
-            <svg class="w-3.5 h-3.5" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
-          </a>
-        </div>
-
+  <footer>
+    <div class="wrap">
+      <div class="banner">
+        <img src="/images/mostafizur-rahman.webp?v=2" width="760" height="799" loading="lazy" alt="">
+        <h2>Prefer to talk about your fleet first?</h2>
+        <a class="btn dark" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a>
       </div>
-
-      <div class="pt-6 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
-        <p>© 2026 Mostafizur Rahman (PPC Mostafiz). Specialized Google Ads Consultant for Transportation Fleets.</p>
+      <div class="cols">
+        <div><p class="brand"><img src="/images/logo/logo-color-on-dark.svg" width="239" height="48" alt="PPC Mostafiz" loading="lazy"></p><p>Google Ads for local and service businesses, managed by one specialist.</p></div>
+        <nav aria-label="Pages"><h3>Pages</h3><a href="/">Home</a><a href="/#services">Services</a><a href="/#videos">Videos</a><a href="#faq">Taxi FAQ</a></nav>
+        <nav aria-label="Social profiles"><h3>Follow</h3><a href="https://www.linkedin.com/in/ppcmostafiz/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.youtube.com/@ppcmostafiz" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://web.facebook.com/ppcmostafizur/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/ppcmostafiz/" target="_blank" rel="noopener noreferrer">Instagram</a></nav>
+        <nav aria-label="Contact"><h3>Contact</h3><a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="mailto:ppcmostafiz@gmail.com">ppcmostafiz@gmail.com</a></nav>
       </div>
-
+      <div class="legal"><p>© 2026 Mostafizur Rahman (PPC Mostafiz). All rights reserved.</p><p>Based in Bangladesh. Working with clients worldwide. Passenger and taxi photos: Pexels.</p></div>
+      <svg class="wordmark" viewBox="0 0 1200 158" aria-hidden="true"><defs><linearGradient id="wordFade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c5288"/><stop offset="1" stop-color="#2c5288" stop-opacity=".12"/></linearGradient></defs><text x="0" y="146" textLength="1200" lengthAdjust="spacingAndGlyphs" fill="url(#wordFade)">PPC MOSTAFIZ</text></svg>
     </div>
   </footer>
 
-  <!-- Submission Confirmation Modal -->
-  <div id="taxiModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
-    <div class="glass-card max-w-md w-full p-8 rounded-3xl border border-amber-500/40 text-center space-y-5 shadow-2xl animate-in fade-in zoom-in duration-200">
-      <div class="w-16 h-16 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40 flex items-center justify-center mx-auto text-2xl font-bold">
-        ✓
-      </div>
-      <div class="space-y-2">
-        <h3 data-lead-title class="text-2xl font-bold text-white">One Last Step</h3>
-        <p data-lead-text class="text-xs text-slate-300 leading-relaxed">
-          Your details are ready. Tap the button below, then press Send in WhatsApp so I receive your request and can start your custom 48-Hour Taxi PPC Audit.
-        </p>
-      </div>
-      <div class="flex flex-col gap-2 pt-2">
-        <a id="modalWhatsAppBtn" data-lead-whatsapp href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs flex items-center justify-center space-x-1.5 transition-all">
-          <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-          <span>Send Request on WhatsApp</span>
-        </a>
-        <button id="closeTaxiModalBtn" type="button" class="w-full py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 font-semibold text-xs transition-colors">
-          Close Window
-        </button>
-      </div>
+  <a id="whatsappSticky" class="wa" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp. Usually replies within 2 hours."><img src="/images/chat-photo.webp" width="48" height="48" alt=""><span><b>Chat with me</b>Usually replies within 2 hours</span><i><svg class="ico" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222c0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222c0-59.3-25.2-115-67.1-157m-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4l-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2c0-101.7 82.8-184.5 184.6-184.5c49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6m101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18c-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66c-5.7-9.8 5.7-9.1 16.3-30.3c1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5c-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8c35.2 15.2 49 16.5 66.6 13.9c10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6"/></svg></i></a>
+  <div class="bar" id="actionBar">
+    <a class="btn quiet" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'd%20like%20to%20discuss%20Google%20Ads%20for%20my%20taxi%20company." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    <a class="btn" href="#audit-form">Get a free audit</a>
+  </div>
+
+  <div class="modal hidden" id="formSuccessModal" role="dialog" aria-modal="true" aria-labelledby="leadTitle">
+    <div>
+      <h3 id="leadTitle" data-lead-title>One Last Step</h3>
+      <p data-lead-text>Your details are ready. Tap the button below, then press Send in WhatsApp so Mostafizur Rahman receives your audit request.</p>
+      <a class="btn" id="auditWhatsAppBtn" data-lead-whatsapp href="https://wa.me/8801531986507" target="_blank" rel="noopener noreferrer"><span>Send Request on WhatsApp</span></a>
+      <button class="btn quiet" id="closeModalBtn" type="button">Close</button>
     </div>
   </div>
 
-  <!-- Sticky WhatsApp button (below 1024px the bottom bar has one) -->
-  <a id="whatsappSticky" class="wa" href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi%20operator.%20Let's%20talk%20PPC." target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp. Usually replies within 2 hours."><img src="/images/chat-photo.webp" width="48" height="48" alt=""><span><b>Chat with me</b>Usually replies within 2 hours</span><i><svg class="ico" viewBox="0 0 448 512" aria-hidden="true"><path fill="currentColor" d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222c0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222c0-59.3-25.2-115-67.1-157m-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4l-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2c0-101.7 82.8-184.5 184.6-184.5c49.3 0 95.6 19.2 130.4 54.1s56.2 81.2 56.1 130.5c0 101.8-84.9 184.6-186.6 184.6m101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18c-5.1-1.9-8.8-2.8-12.5 2.8s-14.3 18-17.6 21.8c-3.2 3.7-6.5 4.2-12 1.4c-32.6-16.3-54-29.1-75.5-66c-5.7-9.8 5.7-9.1 16.3-30.3c1.8-3.7.9-6.9-.5-9.7s-12.5-30.1-17.1-41.2c-4.5-10.8-9.1-9.3-12.5-9.5c-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3s19.9 53.7 22.6 57.4c2.8 3.7 39.1 59.7 94.8 83.8c35.2 15.2 49 16.5 66.6 13.9c10.7-1.6 32.8-13.4 37.4-26.4s4.6-24.1 3.2-26.4c-1.3-2.5-5-3.9-10.5-6.6"/></svg></i></a>
-  <!-- Mobile Floating Quick Contact Bar -->
-  <div class="fixed bottom-0 left-0 right-0 z-40 lg:hidden p-3 bg-[#0b0f19]/95 backdrop-blur-lg border-t border-slate-800 flex items-center gap-2">
-    <a href="https://wa.me/8801531986507?text=Hi%20Mostafiz,%20I'm%20a%20taxi%20operator.%20Let's%20talk%20PPC." target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-3 rounded-xl bg-emerald-500 text-white font-bold text-xs flex items-center justify-center space-x-1.5 shadow-md">
-      <svg class="w-4 h-4" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
-      <span>WhatsApp</span>
-    </a>
-    <a href="#audit-form" class="flex-1 py-3 px-3 rounded-xl bg-amber-500 text-slate-950 font-extrabold text-xs flex items-center justify-center space-x-1 shadow-md">
-      <span>Free Audit ➔</span>
-    </a>
-  </div>
-
   <script src="/js/leads.js?v=20261229c"></script>
-  <!-- Interactive JavaScript Logic -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      // 1. Mobile Menu Toggle
-      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-      const mobileMenu = document.getElementById('mobileMenu');
-      const mobileLinks = document.querySelectorAll('.mobile-nav-link');
-      let menuOpen = false;
-
-      if (mobileMenuBtn && mobileMenu) {
-        mobileMenuBtn.addEventListener('click', () => {
-          menuOpen = !menuOpen;
-          if (menuOpen) {
-            mobileMenu.classList.remove('hidden');
-            mobileMenu.classList.add('flex');
-            mobileMenuBtn.querySelector('.menu-icon')?.classList.add('hidden');
-            mobileMenuBtn.querySelector('.close-icon')?.classList.remove('hidden');
-          } else {
-            mobileMenu.classList.add('hidden');
-            mobileMenu.classList.remove('flex');
-            mobileMenuBtn.querySelector('.menu-icon')?.classList.remove('hidden');
-            mobileMenuBtn.querySelector('.close-icon')?.classList.add('hidden');
-          }
-        });
-
-        mobileLinks.forEach(link => {
-          link.addEventListener('click', () => {
-            mobileMenu.classList.add('hidden');
-            mobileMenu.classList.remove('flex');
-            menuOpen = false;
-            mobileMenuBtn.querySelector('.menu-icon')?.classList.remove('hidden');
-            mobileMenuBtn.querySelector('.close-icon')?.classList.add('hidden');
-          });
-        });
-      }
-
-      // 2. FAQ Accordion
-      const faqToggles = document.querySelectorAll('.faq-toggle');
-      faqToggles.forEach(toggle => {
-        toggle.addEventListener('click', () => {
-          const content = toggle.nextElementSibling;
-          const chevron = toggle.querySelector('svg');
-          const isHidden = content.classList.contains('hidden');
-          
-          document.querySelectorAll('.faq-content').forEach(c => c.classList.add('hidden'));
-          document.querySelectorAll('.faq-toggle svg').forEach(icon => icon.classList.remove('rotate-180'));
-
-          if (isHidden) {
-            content.classList.remove('hidden');
-            chevron?.classList.add('rotate-180');
-          }
-        });
-      });
-
-      // 3. Interactive Taxi ROI Simulator
-      const spendInput = document.getElementById('taxiAdSpend');
-      const fareInput = document.getElementById('taxiAvgFare');
-      const fleetType = document.getElementById('taxiFleetType');
-
-      const spendDisplay = document.getElementById('taxiAdSpendDisplay');
-      const fareDisplay = document.getElementById('taxiAvgFareDisplay');
-
-      const projCalls = document.getElementById('projCalls');
-      const projRides = document.getElementById('projRides');
-      const projSavings = document.getElementById('projSavings');
-      const projRevenue = document.getElementById('projRevenue');
-      const projRoas = document.getElementById('projRoas');
-
-      function calculateTaxiROI() {
-        if (!spendInput || !fareInput || !fleetType) return;
-        const spend = parseFloat(spendInput.value) || 1500;
-        const fare = parseFloat(fareInput.value) || 65;
-        const type = fleetType.value || 'hybrid';
-
-        spendDisplay.textContent = `$${spend.toLocaleString()}`;
-        fareDisplay.textContent = `$${fare.toLocaleString()}`;
-
-        let costPerCall = 8.0; // default hybrid
-        let closeRate = 0.75;
-        let wasteRate = 0.35; // typical budget wasted without negatives
-
-        if (type === 'airport') {
-          costPerCall = 9.5;
-          closeRate = 0.80;
-          wasteRate = 0.40;
-        } else if (type === 'executive') {
-          costPerCall = 14.0;
-          closeRate = 0.65;
-          wasteRate = 0.38;
-        }
-
-        const totalCalls = Math.round(spend / costPerCall);
-        const bookedRides = Math.round(totalCalls * closeRate);
-        const grossRevenue = Math.round(bookedRides * fare);
-        const wastedSaved = Math.round(spend * wasteRate);
-        const roas = (grossRevenue / spend).toFixed(1);
-
-        projCalls.textContent = `${totalCalls.toLocaleString()} calls`;
-        projRides.textContent = `${bookedRides.toLocaleString()} rides`;
-        projSavings.textContent = `+$${wastedSaved.toLocaleString()}/mo`;
-        projRevenue.textContent = `$${grossRevenue.toLocaleString()}`;
-        projRoas.textContent = `Estimated ${roas}x Return on Ad Spend`;
-      }
-
-      spendInput?.addEventListener('input', calculateTaxiROI);
-      fareInput?.addEventListener('input', calculateTaxiROI);
-      fleetType?.addEventListener('change', calculateTaxiROI);
-      calculateTaxiROI();
-
-      // 4. Audit Form Submission Handling
-      const auditForm = document.getElementById('taxiAuditForm');
-      const modal = document.getElementById('taxiModal');
-      const closeModalBtn = document.getElementById('closeTaxiModalBtn');
-
-      if (auditForm && modal) {
-        const value = (id) => document.getElementById(id)?.value.trim() || '';
-        const label = (id) => document.getElementById(id)?.selectedOptions[0]?.text || '';
-        window.setupLeadForm({
-          form: auditForm,
-          modal,
-          subject: 'New taxi PPC audit request',
-          greeting: "Hi Mostafiz, I'd like a free Taxi PPC audit.",
-          receivedText: 'Thank you! I have your details and will prepare your custom 48-Hour Taxi PPC Audit.',
-          getLead: () => ({
-            Company: value('fleetName'),
-            Name: value('contactPerson'),
-            Phone: value('contactPhone'),
-            Email: value('contactEmail'),
-            'Service area': value('serviceArea'),
-            'Fleet size': label('fleetSize'),
-            'Ad budget': label('adBudget'),
-            Goal: value('fleetChallenge') || 'Not specified'
-          })
-        });
-
-        closeModalBtn?.addEventListener('click', () => {
-          modal.classList.add('hidden');
-          modal.classList.remove('flex');
-        });
-
-        modal.addEventListener('click', (e) => {
-          if (e.target === modal) {
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-          }
-        });
-      }
-
-    });
-
-    // Start the muted hero video once the page itself has finished loading
-    window.addEventListener('load', () => {
-      const video = document.getElementById('taxiHeroVideo');
-      new IntersectionObserver(([entry], observer) => {
-        if (!entry.isIntersecting) return;
-        video.src = video.dataset.src;
-        observer.disconnect();
-      }).observe(video);
-    });
-  </script>
+  <script src="/js/taxi.js?v=20261230a"></script>
+  <script src="/js/home.js?v=20261230b"></script>
 </body>
 </html>

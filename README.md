@@ -17,12 +17,9 @@ This project is built with static HTML, CSS and vanilla JavaScript. It requires 
 - **Homepage** (`index.html`, `css/home.css`, `js/home.js`): plain HTML, CSS and JavaScript with no framework.
   - Navy `#0f2747` (headings, trust), orange `#f97316` (buttons and accents), cream `#fff4e6`, off-white `#f8fafc`, slate `#1e293b`
   - Outfit font, self-hosted in `fonts/` (SIL Open Font License)
-- **Taxi landing page** (`taxi-google-ads.html`): compiled Tailwind classes in `css/taxi.css`, plus its own inline styles. After changing classes, rebuild from the repository root:
-  ```bash
-  npx tailwindcss@3.4.17 -c tailwind/tailwind.config.js -i tailwind/taxi.css -o css/taxi.css --minify
-  ```
+- **Taxi landing page** (`taxi-google-ads.html`): uses the homepage's `css/home.css` and `js/home.js`, plus `css/taxi.css` for its own sections and `js/taxi.js` for its form fields and calculator.
 - **Lead forms** on both pages send through `js/leads.js`.
-- `/css` and `/js` are cached for a year, so bump `?v=` on the links when those files change.
+- `/css` and `/js` are cached for a year, so bump `?v=` on the links in both pages when those files change.
 
 ## 🔎 SEO
 - The main address is `https://www.ppcmostafiz.com`. Vercel's domain settings already redirect the address without `www` to it.
