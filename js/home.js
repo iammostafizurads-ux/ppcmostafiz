@@ -1,4 +1,4 @@
-/** Homepage behaviour: menu, video, audit form popup, phone action bar. */
+/** Shared by the homepage and taxi page: menu, video, audit form popup, phone action bar. */
 (function () {
   const $ = (id) => document.getElementById(id);
 
@@ -25,12 +25,11 @@
   });
 
   // Audit form (delivery lives in js/leads.js)
-  const form = $('auditForm');
+  const form = document.querySelector('form');
   const modal = $('formSuccessModal');
   const value = (id) => $(id).value.trim();
-  window.setupLeadForm({
-    form,
-    modal,
+  // js/taxi.js sets pageLeadForm for its own fields; these are the homepage's
+  const leadForm = window.pageLeadForm || {
     subject: 'New Google Ads audit request',
     greeting: "Hi Mostafiz, I'd like a free Google Ads audit.",
     receivedText: 'Thank you! Your details have been sent to Mostafizur Rahman, who will review them within 24 business hours.',
@@ -42,12 +41,13 @@
       'Monthly ad spend': value('clientBudget'),
       Goal: value('clientMessage') || 'Not specified'
     })
-  });
+  };
+  window.setupLeadForm({ form, modal, ...leadForm });
 
   const closeModal = () => {
     modal.classList.add('hidden');
     modal.classList.remove('flex');
-    $('submitAuditBtn').focus();
+    form.querySelector('[type="submit"]').focus();
   };
   // Move keyboard focus into the popup when leads.js opens it
   new MutationObserver(() => {
@@ -91,5 +91,5 @@
   new IntersectionObserver(([entry]) => {
     $('actionBar').classList.toggle('away', entry.isIntersecting);
     $('whatsappSticky').classList.toggle('away', entry.isIntersecting);
-  }).observe($('contact'));
+  }).observe(form.closest('section'));
 })();
