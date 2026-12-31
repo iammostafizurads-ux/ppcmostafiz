@@ -34,6 +34,7 @@
 .article .compare { margin-top: 28px; font-size: 1.02rem; line-height: 1.5; }
 .article .compare th, .article .compare td { padding: 14px 16px; }
 .article .compare tbody th { width: 24%; padding-left: 0; }
+.article .compare thead th:first-child { padding-left: 0; }
 
 .article .steps-list { margin-top: 8px; padding: 0; list-style: none; counter-reset: step; }
 .steps-list > li { position: relative; padding-left: 64px; counter-increment: step; }
@@ -41,6 +42,12 @@
 .steps-list > li::before { content: counter(step); position: absolute; left: 0; top: -5px; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--orange); color: var(--navy); font-weight: 700; line-height: 1; }
 .lines { padding: 18px 22px; border-radius: 16px; background: var(--paper); }
 .article .lines { padding-left: 2.4em; }
+.kw { margin-top: 28px; padding: 24px 26px 26px; border-radius: 20px; background: var(--paper); border: 1px solid var(--line); }
+.article .kw h3 { margin-top: 0; }
+.kw pre { margin: 16px 0 0; columns: 2; column-gap: 28px; font: inherit; font-size: 1.02rem; line-height: 1.75; color: var(--navy); white-space: pre-wrap; }
+.copy { margin-top: 18px; min-height: 46px; padding: 10px 22px; border: 2px solid var(--navy); border-radius: 999px; background: #fff; color: var(--navy); font: inherit; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.copy:hover { background: var(--navy); color: #fff; }
+.article .compare small { color: var(--muted); font-size: .95rem; font-weight: 400; }
 .offer { margin-top: 64px; padding: clamp(28px, 4vw, 44px); border-radius: 28px; background: radial-gradient(circle at 100% 100%, rgba(249, 115, 22, .5) 0, transparent 46%), linear-gradient(140deg, #1d4680, var(--deep) 70%); color: var(--soft); }
 .article .offer h2 { margin-top: 0; color: #fff; }
 .offer .btn { margin-top: 26px; }
